@@ -1,36 +1,52 @@
 {
   "amazonAssociateTag": "",
-  "disclosure": "As an Amazon Associate, Truck Port Finder earns from qualifying purchases.",
+  "disclosure": "I may earn a commission on Amazon purchases.",
   "adapters": {
     "6-Pin to 9-Pin": {
-      "label": "6-Pin to 9-Pin adapter",
-      "summary": "Lets a 9-pin ELD or scan tool connect to a 6-pin J1708 diagnostic port.",
+      "label": "6-Pin J1708 to 9-Pin ELD",
+      "summary": "Lets a 9-pin ELD connect to a 6-pin J1708 diagnostic port.",
       "url": "",
       "asin": "",
       "searchQuery": "6 pin to 9 pin truck diagnostic adapter"
     },
     "14-Pin to 9-Pin": {
-      "label": "14-Pin to 9-Pin adapter",
-      "summary": "Lets a 9-pin ELD or scan tool connect to a 14-pin diagnostic port.",
+      "label": "14-Pin RP1226 to 9-Pin ELD",
+      "summary": "Lets a 9-pin ELD connect to a 14-pin RP1226 connector.",
       "url": "",
       "asin": "",
-      "searchQuery": "14 pin to 9 pin truck diagnostic adapter"
+      "searchQuery": "RP1226 to 9 pin ELD cable"
     },
     "OBDII to 9-Pin": {
-      "label": "OBD-II to 9-Pin adapter",
-      "summary": "Lets a 9-pin ELD or scan tool connect to a 16-pin OBD-II diagnostic port.",
+      "label": "16-Pin OBD-II to 9-Pin ELD",
+      "summary": "Lets a 9-pin ELD connect to a 16-pin OBD-II diagnostic port.",
       "url": "",
       "asin": "",
       "searchQuery": "OBD2 to 9 pin truck ELD adapter"
     }
   },
-  "eldSolutions": [
-    {
-      "label": "ELD with a 9-pin cable",
-      "summary": "Most ELDs expect a 9-pin J1939 connection. Confirm the cable matches the port in the cab, or use the adapter listed above.",
+  "accessories": {
+    "ySplitter": {
+      "label": "9-pin Y-splitter",
+      "summary": "Keep the dash port free for a shop scan tool while your ELD stays connected.",
       "url": "",
       "asin": "",
-      "searchQuery": "truck ELD 9 pin"
+      "searchQuery": "9 pin J1939 y splitter"
+    },
+    "codeReader": {
+      "label": "J1939 diesel code reader",
+      "summary": "A 9-pin reader can help confirm the truck is talking on J1939 before you buy an ELD cable.",
+      "url": "",
+      "asin": "",
+      "searchQuery": "J1939 diesel code reader 9 pin"
+    }
+  },
+  "eldSolutions": [
+    {
+      "label": "Need an ELD for this truck?",
+      "summary": "Compare registered ELDs and confirm the cable matches the port in the cab.",
+      "url": "",
+      "asin": "",
+      "searchQuery": "FMCSA registered ELD"
     }
   ]
 }
