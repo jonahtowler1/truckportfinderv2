@@ -1,0 +1,13 @@
+{
+  "name": "truck-port-finder",
+  "private": true,
+  "description": "Static Truck Port Finder site generated from data/truck-ports.json",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "preview": "python3 -m http.server 8080 --directory dist"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
