@@ -1,0 +1,36 @@
+{
+  "amazonAssociateTag": "",
+  "disclosure": "As an Amazon Associate, Truck Port Finder earns from qualifying purchases.",
+  "adapters": {
+    "6-Pin to 9-Pin": {
+      "label": "6-Pin to 9-Pin adapter",
+      "summary": "Lets a 9-pin ELD or scan tool connect to a 6-pin J1708 diagnostic port.",
+      "url": "",
+      "asin": "",
+      "searchQuery": "6 pin to 9 pin truck diagnostic adapter"
+    },
+    "14-Pin to 9-Pin": {
+      "label": "14-Pin to 9-Pin adapter",
+      "summary": "Lets a 9-pin ELD or scan tool connect to a 14-pin diagnostic port.",
+      "url": "",
+      "asin": "",
+      "searchQuery": "14 pin to 9 pin truck diagnostic adapter"
+    },
+    "OBDII to 9-Pin": {
+      "label": "OBD-II to 9-Pin adapter",
+      "summary": "Lets a 9-pin ELD or scan tool connect to a 16-pin OBD-II diagnostic port.",
+      "url": "",
+      "asin": "",
+      "searchQuery": "OBD2 to 9 pin truck ELD adapter"
+    }
+  },
+  "eldSolutions": [
+    {
+      "label": "ELD with a 9-pin cable",
+      "summary": "Most ELDs expect a 9-pin J1939 connection. Confirm the cable matches the port in the cab, or use the adapter listed above.",
+      "url": "",
+      "asin": "",
+      "searchQuery": "truck ELD 9 pin"
+    }
+  ]
+}
