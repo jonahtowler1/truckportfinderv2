@@ -8,7 +8,6 @@ import {
   AMAZON_ASSOCIATE_STATEMENT,
   LEGAL_UPDATED,
   MAKE_ORDER,
-  HEAVY_MAKES,
   PORTS,
   escapeHtml,
   makeSlug,
@@ -25,9 +24,11 @@ import {
   groupTransitions,
   eraLabel,
   cabCopy,
+  rp1226Copy,
   yearFaqs,
   makeFaqs,
   portFaqs,
+  sixteenPinMatchType,
   jsonLd,
 } from "./site.mjs";
 import { loadArt, icon } from "./art.mjs";
@@ -188,6 +189,7 @@ function adapterCard(portType) {
     "6-Pin J1708": ["Check for a round 6-pin socket.", "Check that your ELD supports J1708. The cable only changes the plug."],
     "14-Pin": ["Look for two rows of seven positions.", "Confirm the RP1226 harness and data bus with your ELD provider."],
     OBDII: ["Check for two rows of eight positions.", "Confirm your ELD supports this truck’s protocol before choosing a cable."],
+    "16-Pin J1939": ["This Volvo/Mack port is not standard OBD-II.", "J1939 uses pins 3 and 11. A generic OBD-II cable will not work."],
   }[portType];
   const cable = portType === "6-Pin J1708" ? art["cable-round"] : art["cable-square"];
   return `<section class="card hardware">
@@ -198,11 +200,15 @@ function adapterCard(portType) {
   </section>`;
 }
 
-function colorCard(year) {
-  if (year >= 2015) {
+function colorCard(year, row = null) {
+  const green = row?.greenType2 || year >= 2016;
+  const type2 = affiliates.accessories?.type2Adapter;
+  if (green) {
     return `<section class="card comparison"><h2>Black vs. Green 9-Pin</h2>
-      <div class="type"><i class="swatch"></i><p><strong>Black · Type 1</strong><br>Accepts a black or green plug.</p></div>
-      <div class="type"><i class="swatch green"></i><p><strong>Green · Type 2</strong><br>Requires a green plug. A black plug won’t fit.</p></div>
+      <div class="type"><i class="swatch"></i><p><strong>Black · Type 1</strong><br>Older 250 kbps cables and devices, such as Garmin eLog.</p></div>
+      <div class="type"><i class="swatch green"></i><p><strong>Green · Type 2</strong><br>Newer 500 kbps socket. Modern ELDs plug in directly. A black plug won’t fit.</p></div>
+      <p>Older black Type 1 cables need a Type 2-to-Type 1 adapter or a green 9-pin cable.</p>
+      ${outboundLink(type2, type2?.label || "Type 2 to Type 1 adapter")}
     </section>`;
   }
   return `<section class="card comparison"><h2>Check the plug color</h2><p>Black sockets accept black or green plugs. A green socket needs a green Type 2 plug.</p></section>`;
@@ -227,13 +233,40 @@ function helpfulCard() {
 }
 
 function rp1226Note(row) {
-  if (row.portType === "14-Pin") {
-    return `<section class="card info rp1226-note"><h2>RP1226 connector</h2><p>This 14-pin port is the RP1226 accessory connector used on many newer heavy trucks. Some models also keep a separate 9-pin service port. Confirm the harness your ELD provider recommends.</p><p><a class="inline" href="/ports/14-pin/">Open the 14-pin RP1226 guide ${icon("right")}</a></p></section>`;
-  }
-  if (HEAVY_MAKES.has(row.make) && row.year >= 2018) {
-    return `<section class="card info rp1226-note"><h2>RP1226 on 2018+ trucks</h2><p>Some 2018 and newer heavy trucks also have a 14-pin RP1226 accessory connector, even when this year is listed with another diagnostic port. If you see two rows of seven, check the <a href="/ports/14-pin/">RP1226 guide</a>.</p></section>`;
-  }
-  return "";
+  if (!row.rp1226 && row.portType !== "14-Pin") return "";
+  const item = affiliates.adapters?.["14-Pin to 9-Pin"];
+  return `<section class="card info rp1226-note">
+    <div class="eyebrow">Also equipped with</div>
+    <h2>14-Pin RP1226</h2>
+    <p>${escapeHtml(rp1226Copy(row.make))}</p>
+    <p>RP1226 sits alongside the primary diagnostic port and leaves that port free for a shop scan tool. California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. A 9-pin ELD needs an RP1226 harness if you connect through this accessory port.</p>
+    <p><a class="inline" href="/ports/14-pin/">Open the 14-pin RP1226 guide ${icon("right")}</a></p>
+    ${buyButton(item, "Check RP1226 cable")}
+    ${affiliateHref(item, affiliates) ? disclosure() : ""}
+  </section>`;
+}
+
+function modelNotes(row) {
+  if (!row.notes?.length) return "";
+  return `<section class="card info model-notes"><h2>Model &amp; transition notes</h2><ul class="notes">${row.notes.map((text) => `<li>${icon("hint")}${escapeHtml(text)}</li>`).join("")}</ul></section>`;
+}
+
+function verifySheet(row) {
+  if (!row.verifyPort) return "";
+  const sixteen = sixteenPinMatchType(row);
+  const sixteenLabel = sixteen === "16-Pin J1939" ? "J1939" : "OBD-II";
+  return `<section class="unknown verify"><h2>Visually verify the connector in the cab</h2><p>This year can vary by model or build date. Tap the connector that matches your port.</p></section>
+    <div class="matches" role="group" aria-label="Match a connector">
+      <button class="card match" data-pins="6" aria-pressed="false" aria-controls="verdict">${art.j1708}6-Pin<small>Round · J1708</small></button>
+      <button class="card match" data-pins="9" aria-pressed="false" aria-controls="verdict">${art.j1939}9-Pin<small>Round · J1939</small></button>
+      <button class="card match" data-pins="16" aria-pressed="false" aria-controls="verdict">${art["obd-ii"]}16-Pin<small>${sixteenLabel}</small></button>
+    </div>
+    <div id="verdict" tabindex="-1" aria-live="polite">
+      <div class="tip">${icon("hint")}<div><strong>None of these match?</strong><p>Count empty positions too. If you see two rows of seven, check the 14-pin RP1226 guide. RP1226 is an accessory connector and does not replace the diagnostic port.</p><a class="inline" href="/ports/14-pin/">View 14-pin guide ${icon("right")}</a></div></div>
+    </div>
+    <template id="match-6">${knownPanels(row, { matched: true, portType: "6-Pin J1708", includeFaq: false, includeVerify: false })}</template>
+    <template id="match-9">${knownPanels(row, { matched: true, portType: "9-Pin J1939", includeFaq: false, includeVerify: false })}</template>
+    <template id="match-16">${knownPanels(row, { matched: true, portType: sixteen, includeFaq: false, includeVerify: false })}</template>`;
 }
 
 function yearNote(row) {
@@ -265,22 +298,28 @@ function answerCard(row, { matched = false, portType = row.portType } = {}) {
   const port = PORTS[portType];
   const direct = portType === "9-Pin J1939";
   const location = matched ? "Matched to the connector you selected" : cabCopy(row.make, portType).short;
+  const secondary = !matched && row.rp1226
+    ? `<div class="secondary-port">${icon("plug")}<span>Also equipped with: 14-Pin RP1226</span></div>`
+    : "";
   return `<section class="card answer"><div class="row"><div class="face">${face(portType)}</div><div>
     <h2>${escapeHtml(port.name)}</h2>
     <span class="badge ${direct ? "direct" : ""}">${icon(direct ? "check" : "plug")}${direct ? `<span>Direct plug-in<span class="dot"> · </span><span class="noadapter">No adapter needed</span></span>` : "Adapter needed"}</span>
+    ${secondary}
   </div></div>
   <div class="location">${icon(matched ? "check" : "pin")}${escapeHtml(location)}</div></section>`;
 }
 
-function knownPanels(row, { matched = false, portType = row.portType, includeFaq = true } = {}) {
+function knownPanels(row, { matched = false, portType = row.portType, includeFaq = true, includeVerify = true } = {}) {
   const faqs = yearFaqs({ ...row, portType, adapterRequired: PORTS[portType]?.adapterRequired ?? row.adapterRequired });
   const cab = cabCopy(row.make, portType);
   const showCabArt = portType !== "14-Pin" && ["Freightliner", "Peterbilt", "Kenworth", "International", "Western Star"].includes(row.make);
   return `<div class="resultgrid">
     <div class="stack">
       ${answerCard(row, { matched, portType })}
-      ${portType === "9-Pin J1939" ? `${colorCard(row.year)}${helpfulCard()}` : adapterCard(portType)}
-      ${rp1226Note({ ...row, portType })}
+      ${portType === "16-Pin J1939" ? `<section class="card warning-callout"><h2>Not standard OBD-II</h2><p>This Volvo/Mack 16-pin port uses a trapezoid shape but carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.</p></section>` : ""}
+      ${portType === "9-Pin J1939" ? `${colorCard(row.year, row)}${helpfulCard()}` : adapterCard(portType)}
+      ${rp1226Note({ ...row, portType, rp1226: matched ? portType === "14-Pin" : row.rp1226 })}
+      ${matched ? "" : modelNotes(row)}
     </div>
     <div class="secondary">
       <section class="card info"><h2>Where to look in the cab</h2>${showCabArt ? `<div class="cabart">${art.cab}</div>` : ""}<p>${escapeHtml(cab.long)}</p>
@@ -288,7 +327,8 @@ function knownPanels(row, { matched = false, portType = row.portType, includeFaq
       </section>
       ${includeFaq ? faqBlock(faqs) : ""}
     </div>
-  </div>`;
+  </div>
+  ${includeVerify && !matched ? verifySheet(row) : ""}`;
 }
 
 function homepage() {
@@ -303,7 +343,7 @@ function homepage() {
     </details>`;
   }).join("");
 
-  const guides = ["6-Pin J1708", "9-Pin J1939", "14-Pin", "OBDII"].map((portType) => {
+  const guides = ["6-Pin J1708", "9-Pin J1939", "14-Pin", "OBDII", "16-Pin J1939"].map((portType) => {
     const port = PORTS[portType];
     return `<a class="guide card" href="/ports/${port.slug}/">${art[port.art]}<span><strong>${escapeHtml(port.name)}</strong><small>${escapeHtml(port.shape)}</small></span>${icon("right")}</a>`;
   }).join("");
@@ -325,7 +365,7 @@ function homepage() {
     </div></div>
     <div class="columns">
       <section>
-        <div class="sectiontitle"><h2>Browse by make</h2><span>2000–2026</span></div>
+        <div class="sectiontitle"><h2>Browse by make</h2><span>2000–2027</span></div>
         <div class="card makes">${makeBlocks}</div>
       </section>
       <section class="guides" id="guides">
@@ -337,7 +377,7 @@ function homepage() {
 
   return layout({
     title: "Truck Diagnostic Port Finder by Make and Year | Truck Port Finder",
-    description: "Look up a truck diagnostic port by make and year. See whether you need a 6-pin, 14-pin RP1226, or OBD-II ELD cable, or if the truck already has a 9-pin J1939 port.",
+    description: "Look up a truck diagnostic port by make and year. See whether you need a 6-pin, Volvo/Mack 16-pin J1939, or OBD-II ELD cable, or if the truck already has a 9-pin J1939 port.",
     path: "/",
     body,
     extraHead: jsonLd({
@@ -365,7 +405,7 @@ function makePage(make) {
   }).join("");
 
   const body = `<div class="page">
-    <p class="eyebrow">${escapeHtml(displayMake(make))} · 2000–2026</p>
+    <p class="eyebrow">${escapeHtml(displayMake(make))} · 2000–2027</p>
     <h1>${escapeHtml(displayMake(make))} diagnostic ports</h1>
     <p class="lead">Year-by-year connector notes for ${escapeHtml(displayMake(make))} trucks.</p>
     <section class="card info"><h2>Port transitions</h2><ul class="notes">${overview}</ul></section>
@@ -376,7 +416,7 @@ function makePage(make) {
 
   return layout({
     title: `${displayMake(make)} Diagnostic Port by Year | Truck Port Finder`,
-    description: `See the ${displayMake(make)} diagnostic port for every model year from 2000 to 2026, including 6-pin, 9-pin, 14-pin RP1226, and OBD-II ELD cable notes.`,
+    description: `See the ${displayMake(make)} diagnostic port for every model year from 2000 to 2027, including 6-pin, 9-pin, Volvo/Mack 16-pin J1939, RP1226, and OBD-II ELD cable notes.`,
     path: makePath(make),
     body,
     extraHead: jsonLd({
@@ -390,48 +430,21 @@ function makePage(make) {
 }
 
 function yearPage(row) {
-  const unknown = isUnknown(row);
   const makeName = displayMake(row.make);
   const faqs = yearFaqs(row);
-  const title = unknown
-    ? `${row.year} ${makeName} Diagnostic Port: Check the Cab | Truck Port Finder`
-    : `${row.year} ${makeName} Diagnostic Port & ELD Cable (${displayPort(row.portType)}) | Truck Port Finder`;
-  const description = unknown
-    ? `The ${row.year} ${makeName} diagnostic port is not confirmed. Check the connector in the cab and match it to the port guides.`
-    : `The ${row.year} ${makeName} uses a ${displayPort(row.portType)} diagnostic port${row.adapterRequired ? ` and typically needs a ${displayAdapter(row.recommendedAdapter)} ELD cable` : " and usually does not need an ELD adapter"}.`;
+  const title = `${row.year} ${makeName} Diagnostic Port & ELD Cable (${displayPort(row.portType)}) | Truck Port Finder`;
+  const description = `The ${row.year} ${makeName} uses a ${displayPort(row.portType)} diagnostic port${row.adapterRequired ? ` and typically needs a ${displayAdapter(row.recommendedAdapter)} ELD cable` : " and usually does not need an ELD adapter"}${row.rp1226 ? ". Many of these trucks also have a 14-pin RP1226 accessory connector" : ""}.`;
 
   const top = `<div class="topline"><h1>${row.year} ${escapeHtml(makeName)}</h1>${stepper(row)}<a class="change" href="/">${icon("swap")}Change truck</a></div>`;
-
-  let body;
-  let scripts = "";
-  if (unknown) {
-    const cab = cabCopy(row.make, "Unknown");
-    body = `${top}
-      <section class="unknown"><h2>Port isn't confirmed for this year. Check your cab.</h2><p>Tap the connector that matches your port.</p></section>
-      <div class="matches" role="group" aria-label="Match a connector">
-        <button class="card match" data-pins="6" aria-pressed="false" aria-controls="verdict">${art.j1708}6-Pin<small>Round · J1708</small></button>
-        <button class="card match" data-pins="9" aria-pressed="false" aria-controls="verdict">${art.j1939}9-Pin<small>Round · J1939</small></button>
-        <button class="card match" data-pins="16" aria-pressed="false" aria-controls="verdict">${art["obd-ii"]}16-Pin<small>OBD-II</small></button>
-      </div>
-      <div id="verdict" tabindex="-1" aria-live="polite">
-        <div class="tip">${icon("pin")}<div><strong>Where to look in the cab</strong><p>${escapeHtml(cab.long)}</p></div></div>
-        <div class="tip">${icon("hint")}<div><strong>None of these match?</strong><p>Count empty positions too. If you see two rows of seven, check the 14-pin guide.</p><a class="inline" href="/ports/14-pin/">View 14-pin guide ${icon("right")}</a></div></div>
-      </div>
-      <template id="match-6">${knownPanels(row, { matched: true, portType: "6-Pin J1708", includeFaq: false })}</template>
-      <template id="match-9">${knownPanels(row, { matched: true, portType: "9-Pin J1939", includeFaq: false })}</template>
-      <template id="match-16">${knownPanels(row, { matched: true, portType: "OBDII", includeFaq: false })}</template>
-      ${faqBlock(faqs)}`;
-    scripts = `<script src="/assets/unknown.js" defer></script>`;
-  } else {
-    body = `${top}${knownPanels(row)}`;
-  }
+  const body = `${top}${knownPanels(row)}`;
+  const scripts = row.verifyPort ? `<script src="/assets/unknown.js" defer></script>` : "";
 
   return layout({
     title,
     description,
     path: yearPath(row.make, row.year),
     body,
-    robots: unknown ? "noindex, follow" : "index, follow",
+    robots: "index, follow",
     extraHead: jsonLd({
       "@context": "https://schema.org",
       "@graph": [
@@ -448,15 +461,15 @@ function yearPage(row) {
 }
 
 function portsIndex() {
-    const cards = ["6-Pin J1708", "9-Pin J1939", "14-Pin", "OBDII"]
+    const cards = ["6-Pin J1708", "9-Pin J1939", "14-Pin", "OBDII", "16-Pin J1939"]
     .map((portType) => {
       const port = PORTS[portType];
       return `<a class="guide card" href="/ports/${port.slug}/">${art[port.art]}<span><strong>${escapeHtml(port.name)}</strong><small>${escapeHtml(port.shape)}</small></span>${icon("right")}</a>`;
     })
     .join("");
   return layout({
-    title: "Truck Diagnostic Port Guides: 9-Pin, 6-Pin, 14-Pin RP1226, OBD-II | Truck Port Finder",
-    description: "Visual guides for 9-pin J1939, 6-pin J1708, 14-pin RP1226, and 16-pin OBD-II truck diagnostic ports.",
+    title: "Truck Diagnostic Port Guides: 9-Pin, 6-Pin, 14-Pin RP1226, OBD-II, Volvo/Mack 16-Pin | Truck Port Finder",
+    description: "Visual guides for 9-pin J1939, 6-pin J1708, 14-pin RP1226, 16-pin OBD-II, and Volvo/Mack 16-pin J1939 truck diagnostic ports.",
     path: "/ports/",
     body: `<div class="page"><p class="eyebrow">Connector reference</p><h1>Port guides</h1><p class="lead">Match the socket in the cab, then open the guide for fitment notes.</p><div class="guidegrid">${cards}</div></div>`,
     extraHead: jsonLd({
@@ -469,7 +482,9 @@ function portsIndex() {
 function portPage(portType) {
   const port = PORTS[portType];
   const faqs = portFaqs(portType);
-  const matching = trucks.filter((row) => row.portType === portType);
+  const matching = portType === "14-Pin"
+    ? trucks.filter((row) => row.rp1226)
+    : trucks.filter((row) => row.portType === portType);
   const makesUsing = sortMakes([...new Set(matching.map((row) => row.make))]);
   const samples = makesUsing.flatMap((make) => {
     const rows = matching.filter((row) => row.make === make);
@@ -487,19 +502,20 @@ function portPage(portType) {
   const copy = {
     "9-Pin J1939": ["Look for eight contacts around one center contact. The drawing stays charcoal; check the socket color in the cab.", "A green Type 2 plug fits either socket. A black Type 1 plug only fits a black socket."],
     "6-Pin J1708": ["Look for one contact near the center, four to the sides and one at the bottom of a round housing.", "A 9-pin ELD needs a 6-to-9-pin cable and support for J1708."],
-    "14-Pin": ["Look for two rows of seven positions in a rectangular housing with a locking tab.", "The RP1226 accessory connector may sit behind a dash panel, alongside a separate diagnostic port."],
-    OBDII: ["Look for a trapezoid with two rows of eight positions. Some positions can be empty.", "The shape alone doesn’t tell you the protocol. Check your ELD provider’s compatibility list."],
+    "14-Pin": ["Look for two rows of seven positions in a rectangular housing with a locking tab.", "The RP1226 accessory connector sits alongside the primary diagnostic port. It does not replace that port. California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port."],
+    OBDII: ["Look for a trapezoid with two rows of eight positions. Some positions can be empty.", "The shape alone doesn’t tell you the protocol. Volvo and Mack 16-pin ports look similar but carry J1939 on pins 3 and 11, not standard OBD-II."],
+    "16-Pin J1939": ["Look for a trapezoid with two rows of eight positions, the same outline as OBD-II.", "This Volvo/Mack port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work."],
   }[portType];
 
   const body = `<div class="page guide-page">
     <p class="eyebrow">${escapeHtml(port.shape)} connector</p>
-    <h1>${escapeHtml(port.name)} diagnostic port</h1>
+    <h1>${escapeHtml(port.name)} ${portType === "14-Pin" ? "connector" : "diagnostic port"}</h1>
     <p class="lead">${escapeHtml(port.description)}</p>
     <div class="face">${art[port.art]}</div>
     <section class="card info"><h2>How to spot it</h2><p>${escapeHtml(copy[0])}</p><p>${escapeHtml(copy[1])}</p></section>
     <section class="card info howto"><h2>How to check this port</h2><ol>${steps.map((step) => `<li>${escapeHtml(step)}</li>`).join("")}</ol></section>
-    <section class="card info"><h2>Trucks that commonly use it</h2><p>In this site’s dataset, the ${escapeHtml(port.shortName)} port appears on ${makesUsing.map((make) => escapeHtml(displayMake(make))).join(", ")}.</p><ul class="notes">${samples}</ul></section>
-    ${port.adapterRequired ? adapterCard(portType) : colorCard(2019)}
+    <section class="card info"><h2>${portType === "14-Pin" ? "Trucks that commonly have it" : "Trucks that commonly use it"}</h2><p>In this site’s dataset, the ${escapeHtml(port.shortName)} ${portType === "14-Pin" ? "accessory connector" : "port"} appears on ${makesUsing.map((make) => escapeHtml(displayMake(make))).join(", ")}.</p><ul class="notes">${samples}</ul></section>
+    ${port.adapterRequired ? adapterCard(portType) : colorCard(2019, { greenType2: true })}
     ${faqBlock(faqs)}
   </div>`;
 
@@ -550,7 +566,7 @@ function aboutPage() {
       <section class="card info">
         <h2>What this site does</h2>
         <p>Truck Port Finder helps you look up a truck diagnostic port by make and year. After you pick a truck, the page shows the connector this guide lists for that year, where to look in the cab, and whether a 9-pin ELD usually needs an adapter.</p>
-        <p>The site covers common U.S. makes from 2000 through 2026, plus visual guides for 6-pin J1708, 9-pin J1939, 14-pin RP1226, and 16-pin OBD-II.</p>
+        <p>The site covers common U.S. makes from 2000 through 2027, plus visual guides for 6-pin J1708, 9-pin J1939, 14-pin RP1226, 16-pin OBD-II, and Volvo/Mack 16-pin J1939.</p>
       </section>
       <section class="card info">
         <h2>Who it is built for</h2>
@@ -564,7 +580,8 @@ function aboutPage() {
           <li>Find the diagnostic connector in the cab. On many trucks it sits on the lower dash, near the steering column or the driver’s kick panel.</li>
           <li>Count every pin position on the face of the connector, including empty cavities. Ignore keyways and mounting tabs.</li>
           <li>Compare the socket with the drawings in the <a href="/ports/">port guides</a>. A round 6-pin, round 9-pin, rectangular 14-pin, and trapezoid 16-pin connector do not interchange.</li>
-          <li>If the year page says the port is not confirmed, match the connector in the cab to the 6-pin, 9-pin, or 16-pin faces before you choose a cable.</li>
+          <li>If the year page asks you to visually verify the port, match the connector in the cab to the 6-pin, 9-pin, or 16-pin faces before you choose a cable.</li>
+          <li>On Volvo and Mack trucks with a 16-pin port, confirm it is J1939 on pins 3 and 11. A generic OBD-II cable will not work.</li>
           <li>Confirm cable and protocol support with your ELD provider before you order. A matching plug shape alone does not guarantee the device will talk to the truck.</li>
         </ol>
         <p>Trucks built near a model-year change can have a different connector than the year list. Always match the socket in the cab.</p>
@@ -725,7 +742,7 @@ for (const make of makes) {
   urls.push(canonical(makePath(make)));
   for (const row of byMake[make]) {
     await writePage(`${makeSlug(make)}/${row.year}/index.html`, yearPage(row));
-    if (!isUnknown(row)) urls.push(canonical(yearPath(make, row.year)));
+    urls.push(canonical(yearPath(make, row.year)));
   }
 }
 

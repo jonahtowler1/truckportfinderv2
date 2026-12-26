@@ -96,6 +96,9 @@ footer svg{width:16px!important}
 .badge{margin-top:10px;border-radius:7px;background:#e9edee;display:inline-flex;align-items:center;font-weight:700;font-size:13px;letter-spacing:-.015em;gap:6px;padding:6px 9px;line-height:1.4}
 .badge svg{width:17px;height:17px}
 .direct{background:#e5f1eb;color:#21553f}
+.secondary-port{margin-top:10px;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:-.015em;color:#36434b}
+.secondary-port svg{width:17px;height:17px}
+.model-notes{margin-top:0}
 .location{margin-top:17px;border-top:1px solid var(--rule);padding-top:15px;display:flex;align-items:center;font-size:14px;letter-spacing:-.015em;gap:9px;color:#36434b}
 .location svg{width:18px}
 .resultgrid,.stack,.secondary{display:grid;gap:var(--gap);align-content:start;min-width:0}
@@ -264,6 +267,8 @@ footer .disclosure{margin:0;text-align:left}
 .legal ol,.legal ul{padding-left:18px;color:var(--muted)}
 .legal li+li{margin-top:8px}
 .legal a{display:inline;min-height:0;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.warning-callout{padding:var(--pad);border-color:#e4d3a2;background:#fff8e8}
+.warning-callout h2{margin:0 0 8px;font-size:19px}
 .associate-callout{padding:16px 18px;border:1px solid #e4d3a2;border-radius:var(--round);background:#fff8e8;margin:8px 0 18px}
 .associate-callout p{color:var(--ink);font-weight:700;font-size:16px;letter-spacing:-.02em}
 .makes a.make-link{font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}

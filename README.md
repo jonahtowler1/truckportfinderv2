@@ -21,9 +21,9 @@ npm run verify
 
 ## Update truck data
 
-Edit `data/truck-ports.json`, then rebuild. Each row needs `year`, `make`, `portType`, `pins`, `adapterRequired`, and `recommendedAdapter`.
+Edit `data/truck-ports.json`, then rebuild. Each row needs `year`, `make`, `portType`, `pins`, `adapterRequired`, and `recommendedAdapter`. Optional fields include `verifyPort`, `rp1226`, `greenType2`, and `notes`.
 
-Rows with `portType: "Unknown"` or `adapterRequired: null` stay live for cab matching, but they are `noindex` and omitted from `sitemap.xml`.
+Rows flagged `verifyPort: true` keep the visual connector cheat sheet so a driver can double-check the cab. All confirmed year pages are indexed and listed in `sitemap.xml`.
 
 ## Activate affiliate links
 
@@ -53,4 +53,4 @@ Set `contactEmail` in `data/site-config.json` to show a mailto link on the priva
 3. Publish directory: `dist`
 4. Attach the custom domain `truckportfinder.com`
 
-`netlify.toml` already sets the build command, publish directory, and cache headers.
+`netlify.toml` already sets the build command, publish directory, cache headers, and 301 redirects from the old `/hino-isuzu/` and `/trucks/hino-isuzu` URLs to the homepage.

@@ -36,3 +36,28 @@
   for = "/"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+[[redirects]]
+  from = "/trucks/hino-isuzu"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/trucks/hino-isuzu/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/hino-isuzu"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/hino-isuzu/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/hino-isuzu/*"
+  to = "/"
+  status = 301
