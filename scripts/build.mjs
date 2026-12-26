@@ -14,6 +14,9 @@ import {
   displayMake,
   displayPort,
   displayAdapter,
+  adapterBadge,
+  adapterSummary,
+  ADAPTER_WHY,
   isUnknown,
   canonical,
   yearPath,
@@ -201,6 +204,7 @@ function adapterCard(portType) {
   const cable = portType === "6-Pin J1708" ? art["cable-round"] : art["cable-square"];
   return `<section class="card hardware">
     <div class="row"><div><div class="eyebrow">Recommended adapter</div><h2>${escapeHtml(port.name)} → 9-Pin ELD</h2></div>${cable}</div>
+    <p>${escapeHtml(ADAPTER_WHY)}</p>
     <ul class="notes">${notes.map((text) => `<li>${icon("check")}${escapeHtml(text)}</li>`).join("")}</ul>
     ${buyButton(item)}
     ${affiliateHref(item, affiliates) ? disclosure() : ""}
@@ -310,9 +314,9 @@ function answerCard(row, { matched = false, portType = row.portType } = {}) {
     : "";
   return `<section class="card answer"><div class="row"><div class="face">${face(portType)}</div><div>
     <h2>${escapeHtml(port.name)}</h2>
-    <span class="badge ${direct ? "direct" : ""}">${icon(direct ? "check" : "plug")}${direct ? `<span>Direct plug-in<span class="dot"> · </span><span class="noadapter">No adapter needed</span></span>` : "Adapter needed"}</span>
     ${secondary}
   </div></div>
+  <span class="badge ${direct ? "direct" : ""}">${icon(direct ? "check" : "plug")}${escapeHtml(adapterBadge(!direct))}</span>
   <div class="location">${icon(matched ? "check" : "pin")}${escapeHtml(location)}</div></section>`;
 }
 
@@ -423,7 +427,7 @@ function makePage(make) {
   const overview = groups.map((group) => {
     const years = group.start === group.end ? `${group.start}` : `${group.start}–${group.end}`;
     if (isUnknown(group.rows[0])) return `<li>${icon("hint")}<span><strong>${years}:</strong> port not confirmed. Check the cab.</span></li>`;
-    return `<li>${icon("check")}<span><strong>${years}:</strong> ${escapeHtml(displayPort(group.portType))}${group.adapterRequired ? " · adapter needed" : " · direct plug-in"}</span></li>`;
+    return `<li>${icon("check")}<span><strong>${years}:</strong> ${escapeHtml(displayPort(group.portType))} · ${escapeHtml(adapterSummary(group.adapterRequired))}</span></li>`;
   }).join("");
 
   const body = `<div class="page">

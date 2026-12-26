@@ -146,10 +146,29 @@ for (const row of trucks) {
   if (row.notes?.length && !html.includes("Model &amp; transition notes") && !html.includes("Model & transition notes")) {
     fail(`Year page ${row.make} ${row.year} is missing model notes`);
   }
+  if (row.portType === "9-Pin J1939") {
+    if (!html.includes("No adapter needed for most ELDs")) {
+      fail(`Year page ${row.make} ${row.year} is missing the most-ELDs adapter badge`);
+    }
+    if (html.includes("Direct plug-in") || html.includes(">No adapter needed<") || html.includes("No adapter needed</span>")) {
+      fail(`Year page ${row.make} ${row.year} still uses the old direct plug-in badge`);
+    }
+  } else if (row.adapterRequired) {
+    if (!html.includes("Adapter needed for 9-pin ELDs")) {
+      fail(`Year page ${row.make} ${row.year} is missing the 9-pin ELD adapter badge`);
+    }
+    if (html.includes(">Adapter needed<") || html.includes("Adapter needed</span>")) {
+      fail(`Year page ${row.make} ${row.year} still uses the old Adapter needed badge`);
+    }
+    if (!html.includes("Most heavy-duty ELDs come with a 9-pin cable")) {
+      fail(`Year page ${row.make} ${row.year} is missing the ELD adapter explanation`);
+    }
+  }
 }
 
 const sample = await readFile(path.join(dist, "freightliner/2019/index.html"), "utf8");
 if (!sample.includes("Black vs. Green 9-Pin")) fail("2019 Freightliner is missing black vs green callout");
+if (!sample.includes("No adapter needed for most ELDs")) fail("2019 Freightliner is missing the most-ELDs adapter badge");
 if (!sample.includes("Change truck")) fail("Year page is missing Change truck");
 if (!sample.includes('"@type":"FAQPage"') || !sample.includes('"@type":"BreadcrumbList"')) {
   fail("Year page is missing FAQ or breadcrumb JSON-LD");
@@ -172,6 +191,8 @@ const volvo2014 = await readFile(path.join(dist, "volvo/2014/index.html"), "utf8
 if (!volvo2014.includes("16-Pin J1939 (Volvo/Mack)")) fail("2014 Volvo is missing 16-pin J1939");
 if (!volvo2014.includes("pins 3 and 11") && !volvo2014.includes("pins 3 &amp; 11")) fail("2014 Volvo is missing the J1939 pin warning");
 if (!volvo2014.includes("NOT standard OBD-II") && !volvo2014.includes("not standard OBD-II")) fail("2014 Volvo is missing the not-OBD-II warning");
+if (!volvo2014.includes("Adapter needed for 9-pin ELDs")) fail("2014 Volvo is missing the 9-pin ELD adapter badge");
+if (!volvo2014.includes("Most heavy-duty ELDs come with a 9-pin cable")) fail("2014 Volvo is missing the ELD adapter explanation");
 
 const mack2010 = await readFile(path.join(dist, "mack/2010/index.html"), "utf8");
 if (!mack2010.includes("9-Pin J1939")) fail("2010 Mack should be 9-pin J1939");

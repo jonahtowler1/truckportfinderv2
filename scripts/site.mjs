@@ -180,6 +180,16 @@ export function displayAdapter(adapter) {
   return adapter;
 }
 
+export const ADAPTER_WHY = "Most heavy-duty ELDs come with a 9-pin cable, so you'll need this adapter to connect to this truck's port.";
+
+export function adapterBadge(adapterRequired) {
+  return adapterRequired ? "Adapter needed for 9-pin ELDs" : "No adapter needed for most ELDs";
+}
+
+export function adapterSummary(adapterRequired) {
+  return adapterRequired ? "adapter needed for 9-pin ELDs" : "no adapter needed for most ELDs";
+}
+
 export function sixteenPinMatchType(row) {
   return row.make === "Volvo" || row.make === "Mack" ? "16-Pin J1939" : "OBDII";
 }
@@ -314,7 +324,7 @@ export function makeFaqs(make, groups) {
   return [
     [`What diagnostic port does a ${name} use?`, `It depends on the model year. This guide lists ${summary}. Always confirm the socket in the cab.`],
     [`When did ${name} trucks change diagnostic ports?`, `Use the year list on this page. Port changes are listed by year so you can open the matching ${name} page.`],
-    ["Do I need an ELD adapter?", "A 9-pin J1939 truck can often plug in directly. 6-pin, Volvo/Mack 16-pin J1939, and OBD-II trucks usually need the matching harness for a 9-pin ELD. A 14-pin RP1226 connector is an accessory port that sits alongside the diagnostic port."],
+    ["Do I need an ELD adapter?", "Most heavy-duty ELDs come with a 9-pin cable. A 9-pin J1939 truck can often plug in directly. 6-pin, Volvo/Mack 16-pin J1939, and OBD-II trucks usually need the matching harness for a 9-pin ELD. A 14-pin RP1226 connector is an accessory port that sits alongside the diagnostic port."],
   ];
 }
 
