@@ -36,6 +36,9 @@ if (!(await exists("sitemap.xml"))) fail("Missing sitemap.xml");
 if (!(await exists("robots.txt"))) fail("Missing robots.txt");
 if (!(await exists("og.png"))) fail("Missing og.png");
 if (!(await exists("ports/index.html"))) fail("Missing ports index");
+if (!(await exists("about/index.html"))) fail("Missing about page");
+if (!(await exists("privacy/index.html"))) fail("Missing privacy page");
+if (!(await exists("disclosure/index.html"))) fail("Missing disclosure page");
 
 for (const make of MAKE_ORDER) {
   if (!(await exists(`${makeSlug(make)}/index.html`))) fail(`Missing make hub ${make}`);
@@ -48,43 +51,48 @@ for (const row of trucks) {
   if (!(await exists(rel))) fail(`Missing year page ${rel}`);
 }
 
-if (trucks.length !== 243) fail(`Expected 243 dataset rows, found ${trucks.length}`);
+if (trucks.length !== 280) fail(`Expected 280 dataset rows, found ${trucks.length}`);
+if (trucks.some((row) => row.make === "Hino/Isuzu")) fail("Dataset still includes Hino/Isuzu");
+if (!trucks.some((row) => row.make === "Hino") || !trucks.some((row) => row.make === "Isuzu")) {
+  fail("Dataset is missing Hino or Isuzu");
+}
+if (trucks.some((row) => row.year < 2000 || row.year > 2027)) fail("Dataset years are outside 2000-2027");
+if (MAKE_ORDER.length !== 10) fail(`Expected 10 makes, found ${MAKE_ORDER.length}`);
 
 const homepage = await readFile(path.join(dist, "index.html"), "utf8");
 if (!homepage.includes("Light Duty")) fail("Homepage is missing Light Duty");
+if (!homepage.includes("Hino") || !homepage.includes("Isuzu")) fail("Homepage is missing Hino or Isuzu");
+if (homepage.includes("Hino/Isuzu") || homepage.includes("Hino / Isuzu")) fail("Homepage still shows combined Hino/Isuzu");
+if (!homepage.includes("2000–2027")) fail("Homepage is missing the 2000-2027 year range");
 if (!homepage.includes("Find my port")) fail("Homepage is missing lookup button");
 if (!homepage.includes('"@type":"WebSite"')) fail("Homepage is missing WebSite JSON-LD");
 if (!homepage.includes('property="og:image"')) fail("Homepage is missing og:image");
 
 const unknownRows = trucks.filter(isUnknown);
-if (unknownRows.length !== 13) fail(`Expected 13 unknown rows, found ${unknownRows.length}`);
+if (unknownRows.length !== 0) fail(`Expected 0 unknown rows, found ${unknownRows.length}`);
 
-for (const row of unknownRows) {
-  const html = await readFile(path.join(dist, `${makeSlug(row.make)}/${row.year}/index.html`), "utf8");
-  if (/no adapter needed/i.test(html) && !html.includes("match-9")) {
-    fail(`Unknown page ${row.make} ${row.year} still says no adapter needed before a cab match`);
-  }
-  if (!html.includes("isn't confirmed") && !html.includes("not confirmed")) {
-    fail(`Unknown page ${row.make} ${row.year} is missing unconfirmed copy`);
-  }
-  if (!html.includes('content="noindex, follow"')) {
-    fail(`Unknown page ${row.make} ${row.year} is missing noindex`);
-  }
-  if (!html.includes('data-pins="6"') || !html.includes('data-pins="9"') || !html.includes('data-pins="16"')) {
-    fail(`Unknown page ${row.make} ${row.year} is missing the 3-connector cheat sheet`);
-  }
-}
-
-for (const row of trucks.filter((item) => !isUnknown(item))) {
+for (const row of trucks) {
   const html = await readFile(path.join(dist, `${makeSlug(row.make)}/${row.year}/index.html`), "utf8");
   if (!html.includes(displayPort(row.portType))) {
-    fail(`Confirmed page ${row.make} ${row.year} is missing port type`);
+    fail(`Year page ${row.make} ${row.year} is missing port type`);
   }
   if (!html.includes(`(${displayPort(row.portType)})`)) {
-    fail(`Confirmed page ${row.make} ${row.year} title is missing port type`);
+    fail(`Year page ${row.make} ${row.year} title is missing port type`);
+  }
+  if (html.includes('content="noindex, follow"')) {
+    fail(`Year page ${row.make} ${row.year} is still noindex`);
   }
   if (html.includes("Shopping link not configured")) {
-    fail(`Confirmed page ${row.make} ${row.year} shows placeholder affiliate copy`);
+    fail(`Year page ${row.make} ${row.year} shows placeholder affiliate copy`);
+  }
+  if (row.verifyPort && (!html.includes('data-pins="6"') || !html.includes('data-pins="9"') || !html.includes('data-pins="16"'))) {
+    fail(`Verify-port page ${row.make} ${row.year} is missing the connector cheat sheet`);
+  }
+  if (row.rp1226 && !html.includes("Also equipped with: 14-Pin RP1226")) {
+    fail(`Year page ${row.make} ${row.year} is missing the RP1226 secondary badge`);
+  }
+  if (row.notes?.length && !html.includes("Model &amp; transition notes") && !html.includes("Model & transition notes")) {
+    fail(`Year page ${row.make} ${row.year} is missing model notes`);
   }
 }
 
@@ -96,27 +104,134 @@ if (!sample.includes('"@type":"FAQPage"') || !sample.includes('"@type":"Breadcru
 }
 
 const rp = await readFile(path.join(dist, "freightliner/2024/index.html"), "utf8");
-if (!rp.includes("RP1226")) fail("2024 Freightliner is missing RP1226 callout");
+if (!rp.includes("9-Pin J1939")) fail("2024 Freightliner should list 9-pin as the primary diagnostic port");
+if (!rp.includes("Also equipped with: 14-Pin RP1226")) fail("2024 Freightliner is missing RP1226 secondary badge");
+if (!rp.includes("passenger")) fail("2024 Freightliner is missing Cascadia RP1226 passenger-side location");
+if (!rp.includes("Clean Truck Check")) fail("2024 Freightliner is missing the Clean Truck Check note");
 
 const olderNine = await readFile(path.join(dist, "freightliner/2018/index.html"), "utf8");
-if (!olderNine.includes("RP1226")) fail("2018 Freightliner is missing RP1226 callout");
+if (!olderNine.includes("9-Pin J1939")) fail("2018 Freightliner should stay on 9-pin");
+
+const volvo2012 = await readFile(path.join(dist, "volvo/2012/index.html"), "utf8");
+if (!volvo2012.includes("9-Pin J1939")) fail("2012 Volvo should be 9-pin J1939");
+if (volvo2012.includes("16-Pin OBD-II")) fail("2012 Volvo should not be listed as OBD-II");
+
+const volvo2014 = await readFile(path.join(dist, "volvo/2014/index.html"), "utf8");
+if (!volvo2014.includes("16-Pin J1939 (Volvo/Mack)")) fail("2014 Volvo is missing 16-pin J1939");
+if (!volvo2014.includes("pins 3 and 11") && !volvo2014.includes("pins 3 &amp; 11")) fail("2014 Volvo is missing the J1939 pin warning");
+if (!volvo2014.includes("NOT standard OBD-II") && !volvo2014.includes("not standard OBD-II")) fail("2014 Volvo is missing the not-OBD-II warning");
+
+const mack2010 = await readFile(path.join(dist, "mack/2010/index.html"), "utf8");
+if (!mack2010.includes("9-Pin J1939")) fail("2010 Mack should be 9-pin J1939");
+
+if (await exists("hino-isuzu/index.html")) fail("Old hino-isuzu pages should not be generated");
+if (!(await exists("hino/2027/index.html"))) fail("Missing 2027 Hino page");
+if (!(await exists("isuzu/2027/index.html"))) fail("Missing 2027 Isuzu page");
+if (!(await exists("ports/16-pin-j1939/index.html"))) fail("Missing Volvo/Mack 16-pin J1939 guide");
+
+const affiliatesFile = JSON.parse(await readFile(path.join(root, "data/affiliate-links.json"), "utf8"));
+if (!affiliatesFile.adapters?.["Volvo/Mack 16-Pin J1939 to 9-Pin"]) fail("Missing Volvo/Mack 16-pin adapter affiliate entry");
+if (!affiliatesFile.accessories?.type2Adapter) fail("Missing Type 2 to Type 1 adapter affiliate entry");
+
+const netlify = await readFile(path.join(root, "netlify.toml"), "utf8");
+if (!netlify.includes('from = "/trucks/hino-isuzu"') || !netlify.includes('from = "/trucks/hino-isuzu/*"')) {
+  fail("netlify.toml is missing the required Hino/Isuzu 301 redirects");
+}
 
 const portGuide = await readFile(path.join(dist, "ports/9-pin-j1939/index.html"), "utf8");
 if (!portGuide.includes('"@type":"HowTo"')) fail("Port guide is missing HowTo JSON-LD");
+
+const legalPages = [
+  {
+    rel: "privacy/index.html",
+    canonical: "https://truckportfinder.com/privacy/",
+    required: [
+      "no user accounts",
+      "Netlify",
+      "privacy-friendly analytics",
+      "Amazon or ELD providers",
+      "Privacy questions",
+    ],
+  },
+  {
+    rel: "disclosure/index.html",
+    canonical: "https://truckportfinder.com/disclosure/",
+    required: [
+      "As an Amazon Associate I earn from qualifying purchases.",
+      "at no extra cost",
+      "truck compatibility",
+      "does not hardcode product prices",
+    ],
+  },
+  {
+    rel: "about/index.html",
+    canonical: "https://truckportfinder.com/about/",
+    required: [
+      "U.S. truck drivers, owner-operators, and diesel mechanics",
+      "How to verify a cab port before ordering",
+    ],
+  },
+];
+
+for (const page of legalPages) {
+  const html = await readFile(path.join(dist, page.rel), "utf8");
+  if (!html.includes(`rel="canonical" href="${page.canonical}"`)) {
+    fail(`${page.rel} is missing canonical ${page.canonical}`);
+  }
+  if (!html.includes('property="og:image" content="https://truckportfinder.com/og.png"')) {
+    fail(`${page.rel} is missing og:image`);
+  }
+  if (!html.includes('"@type":"BreadcrumbList"')) {
+    fail(`${page.rel} is missing BreadcrumbList JSON-LD`);
+  }
+  for (const snippet of page.required) {
+    if (!html.toLowerCase().includes(snippet.toLowerCase())) {
+      fail(`${page.rel} is missing required copy: ${snippet}`);
+    }
+  }
+}
+
+const privacyHtml = await readFile(path.join(dist, "privacy/index.html"), "utf8");
+const siteConfig = JSON.parse(await readFile(path.join(root, "data/site-config.json"), "utf8"));
+const configuredEmail = String(siteConfig.contactEmail || "").trim();
+if (!configuredEmail) {
+  if (privacyHtml.includes("mailto:")) fail("Privacy page shows a mailto link while contactEmail is blank");
+  if (!privacyHtml.includes("does not currently list a public contact email")) {
+    fail("Privacy page is missing the blank-contact section");
+  }
+}
+
+const affiliates = JSON.parse(await readFile(path.join(root, "data/affiliate-links.json"), "utf8"));
+const affiliateItems = [
+  ...Object.values(affiliates.adapters || {}),
+  ...Object.values(affiliates.accessories || {}),
+  ...(affiliates.eldSolutions || []),
+];
+const configuredAffiliate = affiliateItems.some((item) => item.url || (item.asin && affiliates.amazonAssociateTag));
+if (!configuredAffiliate) {
+  const yearHtml = await readFile(path.join(dist, "freightliner/2002/index.html"), "utf8");
+  if (yearHtml.includes("Check price on Amazon") || yearHtml.includes("Affiliate link")) {
+    fail("Unconfigured affiliate buttons or badges are visible on a year page");
+  }
+}
 
 const sitemap = await readFile(path.join(dist, "sitemap.xml"), "utf8");
 const robots = await readFile(path.join(dist, "robots.txt"), "utf8");
 if (!robots.includes("https://truckportfinder.com/sitemap.xml")) fail("robots.txt does not point to sitemap");
 
 const sitemapUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => match[1]);
-const expectedSitemap = 1 + 1 + 4 + 9 + (243 - 13);
+const expectedSitemap = 1 + 1 + 5 + 10 + 280 + 3;
 if (sitemapUrls.length !== expectedSitemap) {
   fail(`Expected ${expectedSitemap} sitemap URLs, found ${sitemapUrls.length}`);
 }
-for (const row of unknownRows) {
-  const url = `https://truckportfinder.com${yearPath(row.make, row.year)}`;
-  if (sitemapUrls.includes(url)) fail(`Sitemap still includes noindex page ${url}`);
+for (const pathName of ["/about/", "/privacy/", "/disclosure/"]) {
+  const url = `https://truckportfinder.com${pathName}`;
+  if (!sitemapUrls.includes(url)) fail(`Sitemap is missing ${url}`);
 }
+if (sitemapUrls.some((url) => url.includes("/hino-isuzu"))) fail("Sitemap still lists hino-isuzu");
+if (!sitemapUrls.includes("https://truckportfinder.com/hino/")) fail("Sitemap is missing /hino/");
+if (!sitemapUrls.includes("https://truckportfinder.com/isuzu/")) fail("Sitemap is missing /isuzu/");
+if (!sitemapUrls.includes("https://truckportfinder.com/freightliner/2027/")) fail("Sitemap is missing 2027 year pages");
 
 const htmlFiles = (await walk(dist)).filter((file) => file.endsWith(".html"));
 const hrefs = [];
@@ -130,6 +245,15 @@ for (const file of htmlFiles) {
   }
   if (html.includes("Shopping link not configured")) {
     fail(`Placeholder affiliate copy in ${path.relative(dist, file)}`);
+  }
+  if (!html.includes('href="/about/"') || !html.includes('href="/privacy/"') || !html.includes('href="/disclosure/"')) {
+    fail(`Missing legal footer links in ${path.relative(dist, file)}`);
+  }
+  if (!html.includes("As an Amazon Associate I earn from qualifying purchases.")) {
+    fail(`Missing Amazon Associate statement in ${path.relative(dist, file)}`);
+  }
+  if (/\[(?:TO BE CONFIRMED|EMAIL|CONTACT)[^\]]*\]/i.test(html)) {
+    fail(`Placeholder brackets in ${path.relative(dist, file)}`);
   }
   for (const match of html.matchAll(/href="([^"]+)"/g)) {
     hrefs.push({ file, href: match[1] });

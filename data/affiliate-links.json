@@ -1,6 +1,6 @@
 {
   "amazonAssociateTag": "",
-  "disclosure": "I may earn a commission on Amazon purchases.",
+  "disclosure": "As an Amazon Associate I earn from qualifying purchases.",
   "adapters": {
     "6-Pin to 9-Pin": {
       "label": "6-Pin J1708 to 9-Pin ELD",
@@ -22,9 +22,23 @@
       "url": "",
       "asin": "",
       "searchQuery": "OBD2 to 9 pin truck ELD adapter"
+    },
+    "Volvo/Mack 16-Pin J1939 to 9-Pin": {
+      "label": "Volvo/Mack 16-Pin J1939 to 9-Pin ELD",
+      "summary": "For Volvo and Mack 16-pin J1939 ports with data on pins 3 and 11. This is not a standard OBD-II cable.",
+      "url": "",
+      "asin": "",
+      "searchQuery": "Volvo Mack 16 pin J1939 to 9 pin ELD cable"
     }
   },
   "accessories": {
+    "type2Adapter": {
+      "label": "Type 2 Green 9-Pin to Type 1 Black 9-Pin",
+      "summary": "Lets an older black Type 1 250 kbps cable or device connect to a green Type 2 500 kbps 9-pin socket.",
+      "url": "",
+      "asin": "",
+      "searchQuery": "green type 2 to black type 1 9 pin adapter"
+    },
     "ySplitter": {
       "label": "9-pin Y-splitter",
       "summary": "Keep the dash port free for a shop scan tool while your ELD stays connected.",

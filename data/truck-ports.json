@@ -1,11 +1,457 @@
 [
   {
     "year": 2000,
+    "make": "Freightliner",
+    "portType": "6-Pin J1708",
+    "pins": 6,
+    "adapterRequired": true,
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering.",
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2001,
+    "make": "Freightliner",
+    "portType": "6-Pin J1708",
+    "pins": 6,
+    "adapterRequired": true,
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering.",
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2002,
+    "make": "Freightliner",
+    "portType": "6-Pin J1708",
+    "pins": 6,
+    "adapterRequired": true,
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering.",
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2003,
+    "make": "Freightliner",
+    "portType": "6-Pin J1708",
+    "pins": 6,
+    "adapterRequired": true,
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering.",
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2004,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable.",
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2005,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable.",
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2006,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable.",
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2007,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable.",
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2008,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable.",
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2009,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2010,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2011,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2012,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2013,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2014,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2015,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port."
+    ]
+  },
+  {
+    "year": 2016,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2017,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2018,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2019,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port.",
+      "RP1226 is available on New Cascadia from 2019 on. It was optional on M2/108SD/114SD from 2020\u20132024. 108SD/B2 trucks are often 9-pin only.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2020,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port.",
+      "RP1226 is available on New Cascadia from 2019 on. It was optional on M2/108SD/114SD from 2020\u20132024. 108SD/B2 trucks are often 9-pin only.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2021,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port.",
+      "RP1226 is available on New Cascadia from 2019 on. It was optional on M2/108SD/114SD from 2020\u20132024. 108SD/B2 trucks are often 9-pin only.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2022,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port.",
+      "RP1226 is available on New Cascadia from 2019 on. It was optional on M2/108SD/114SD from 2020\u20132024. 108SD/B2 trucks are often 9-pin only.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2023,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port.",
+      "RP1226 is available on New Cascadia from 2019 on. It was optional on M2/108SD/114SD from 2020\u20132024. 108SD/B2 trucks are often 9-pin only.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2024,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port.",
+      "RP1226 is available on New Cascadia from 2019 on. It was optional on M2/108SD/114SD from 2020\u20132024. 108SD/B2 trucks are often 9-pin only.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2025,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port.",
+      "RP1226 is available on New Cascadia from 2019 on. It was optional on M2/108SD/114SD from 2020\u20132024. 108SD/B2 trucks are often 9-pin only.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2026,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port.",
+      "RP1226 is available on New Cascadia from 2019 on. It was optional on M2/108SD/114SD from 2020\u20132024. 108SD/B2 trucks are often 9-pin only.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2027,
+    "make": "Freightliner",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "Freightliner Sprinter vans use a 16-pin OBD-II port.",
+      "RP1226 is available on New Cascadia from 2019 on. It was optional on M2/108SD/114SD from 2020\u20132024. 108SD/B2 trucks are often 9-pin only.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2000,
     "make": "Peterbilt",
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
   },
   {
     "year": 2001,
@@ -13,7 +459,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
   },
   {
     "year": 2002,
@@ -21,7 +473,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
   },
   {
     "year": 2003,
@@ -29,7 +487,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
   },
   {
     "year": 2004,
@@ -37,7 +501,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
   },
   {
     "year": 2005,
@@ -45,7 +515,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
   },
   {
     "year": 2006,
@@ -53,7 +529,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
   },
   {
     "year": 2007,
@@ -61,7 +543,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
   },
   {
     "year": 2008,
@@ -69,7 +557,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2009,
@@ -77,7 +569,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2010,
@@ -85,7 +581,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2011,
@@ -93,7 +593,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2012,
@@ -101,7 +605,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2013,
@@ -109,7 +617,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2014,
@@ -117,7 +629,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2015,
@@ -125,7 +641,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2016,
@@ -133,7 +653,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2017,
@@ -141,7 +667,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2018,
@@ -149,7 +681,16 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Peterbilt trucks from 2018 on, including 567/579 models from 2019\u20132020. 520/536/548 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2019,
@@ -157,7 +698,16 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Peterbilt trucks from 2018 on, including 567/579 models from 2019\u20132020. 520/536/548 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2020,
@@ -165,7 +715,16 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Peterbilt trucks from 2018 on, including 567/579 models from 2019\u20132020. 520/536/548 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2021,
@@ -173,7 +732,16 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Peterbilt trucks from 2018 on, including 567/579 models from 2019\u20132020. 520/536/548 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2022,
@@ -181,39 +749,101 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Peterbilt trucks from 2018 on, including 567/579 models from 2019\u20132020. 520/536/548 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2023,
     "make": "Peterbilt",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Peterbilt trucks from 2018 on, including 567/579 models from 2019\u20132020. 520/536/548 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2024,
     "make": "Peterbilt",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Peterbilt trucks from 2018 on, including 567/579 models from 2019\u20132020. 520/536/548 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2025,
     "make": "Peterbilt",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Peterbilt trucks from 2018 on, including 567/579 models from 2019\u20132020. 520/536/548 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2026,
     "make": "Peterbilt",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Peterbilt trucks from 2018 on, including 567/579 models from 2019\u20132020. 520/536/548 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2027,
+    "make": "Peterbilt",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Peterbilt trucks from 2018 on, including 567/579 models from 2019\u20132020. 520/536/548 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2000,
@@ -221,7 +851,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
   },
   {
     "year": 2001,
@@ -229,7 +865,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
   },
   {
     "year": 2002,
@@ -237,7 +879,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
   },
   {
     "year": 2003,
@@ -245,7 +893,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
   },
   {
     "year": 2004,
@@ -253,7 +907,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
   },
   {
     "year": 2005,
@@ -261,7 +921,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
   },
   {
     "year": 2006,
@@ -269,7 +935,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2007,
@@ -277,7 +947,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2008,
@@ -285,7 +959,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2009,
@@ -293,7 +971,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2010,
@@ -301,7 +983,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2011,
@@ -309,7 +995,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2012,
@@ -317,7 +1007,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2013,
@@ -325,7 +1019,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2014,
@@ -333,7 +1031,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2015,
@@ -341,7 +1043,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2016,
@@ -349,7 +1055,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2017,
@@ -357,7 +1069,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2018,
@@ -365,7 +1083,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2019,
@@ -373,7 +1097,16 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Kenworth trucks from 2019 on, including T680. Medium-duty T280/T480 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2020,
@@ -381,7 +1114,16 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Kenworth trucks from 2019 on, including T680. Medium-duty T280/T480 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2021,
@@ -389,7 +1131,16 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Kenworth trucks from 2019 on, including T680. Medium-duty T280/T480 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2022,
@@ -397,39 +1148,101 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Kenworth trucks from 2019 on, including T680. Medium-duty T280/T480 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2023,
     "make": "Kenworth",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Kenworth trucks from 2019 on, including T680. Medium-duty T280/T480 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2024,
     "make": "Kenworth",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Kenworth trucks from 2019 on, including T680. Medium-duty T280/T480 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2025,
     "make": "Kenworth",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Kenworth trucks from 2019 on, including T680. Medium-duty T280/T480 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2026,
     "make": "Kenworth",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Kenworth trucks from 2019 on, including T680. Medium-duty T280/T480 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2027,
+    "make": "Kenworth",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on many Kenworth trucks from 2019 on, including T680. Medium-duty T280/T480 models still commonly use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2000,
@@ -437,7 +1250,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
   },
   {
     "year": 2001,
@@ -445,7 +1264,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
   },
   {
     "year": 2002,
@@ -453,7 +1278,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
   },
   {
     "year": 2003,
@@ -461,7 +1292,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
   },
   {
     "year": 2004,
@@ -469,7 +1306,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
   },
   {
     "year": 2005,
@@ -477,7 +1320,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
   },
   {
     "year": 2006,
@@ -485,7 +1334,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
   },
   {
     "year": 2007,
@@ -493,7 +1348,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
   },
   {
     "year": 2008,
@@ -501,7 +1362,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2009,
@@ -509,7 +1374,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2010,
@@ -517,7 +1386,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2011,
@@ -525,7 +1398,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2012,
@@ -533,7 +1410,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2013,
@@ -541,7 +1422,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2014,
@@ -549,7 +1434,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2015,
@@ -557,7 +1446,11 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2016,
@@ -565,7 +1458,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2017,
@@ -573,7 +1472,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2018,
@@ -581,7 +1486,14 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "International CV Series trucks from 2018 on use a 16-pin OBD-II port.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2019,
@@ -589,7 +1501,14 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "International CV Series trucks from 2018 on use a 16-pin OBD-II port.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2020,
@@ -597,7 +1516,17 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "International CV Series trucks from 2018 on use a 16-pin OBD-II port.",
+      "RP1226 is optional on International HV/HX/LT/MV/RH from 2020\u20132023.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2021,
@@ -605,7 +1534,17 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "International CV Series trucks from 2018 on use a 16-pin OBD-II port.",
+      "RP1226 is optional on International HV/HX/LT/MV/RH from 2020\u20132023.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2022,
@@ -613,903 +1552,107 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "International CV Series trucks from 2018 on use a 16-pin OBD-II port.",
+      "RP1226 is optional on International HV/HX/LT/MV/RH from 2020\u20132023.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2023,
     "make": "International",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "International CV Series trucks from 2018 on use a 16-pin OBD-II port.",
+      "RP1226 is optional on International HV/HX/LT/MV/RH from 2020\u20132023.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2024,
     "make": "International",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "International CV Series trucks from 2018 on use a 16-pin OBD-II port.",
+      "RP1226 is standard on International HV/HX/LT/MV/RH from 2024 on.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2025,
     "make": "International",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "International CV Series trucks from 2018 on use a 16-pin OBD-II port.",
+      "RP1226 is standard on International HV/HX/LT/MV/RH from 2024 on.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2026,
     "make": "International",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
-  },
-  {
-    "year": 2000,
-    "make": "Freightliner",
-    "portType": "6-Pin J1708",
-    "pins": 6,
-    "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
-  },
-  {
-    "year": 2001,
-    "make": "Freightliner",
-    "portType": "6-Pin J1708",
-    "pins": 6,
-    "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
-  },
-  {
-    "year": 2002,
-    "make": "Freightliner",
-    "portType": "6-Pin J1708",
-    "pins": 6,
-    "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
-  },
-  {
-    "year": 2003,
-    "make": "Freightliner",
-    "portType": "6-Pin J1708",
-    "pins": 6,
-    "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
-  },
-  {
-    "year": 2004,
-    "make": "Freightliner",
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "International CV Series trucks from 2018 on use a 16-pin OBD-II port.",
+      "RP1226 is standard on International HV/HX/LT/MV/RH from 2024 on.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
-    "year": 2005,
-    "make": "Freightliner",
+    "year": 2027,
+    "make": "International",
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2006,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2007,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2008,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2009,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2010,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2011,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2012,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2013,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2014,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2015,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2016,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2017,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2018,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2019,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2020,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2021,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2022,
-    "make": "Freightliner",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2023,
-    "make": "Freightliner",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
-  },
-  {
-    "year": 2024,
-    "make": "Freightliner",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
-  },
-  {
-    "year": 2025,
-    "make": "Freightliner",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
-  },
-  {
-    "year": 2026,
-    "make": "Freightliner",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
-  },
-  {
-    "year": 2000,
-    "make": "Western Star",
-    "portType": "6-Pin J1708",
-    "pins": 6,
-    "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
-  },
-  {
-    "year": 2001,
-    "make": "Western Star",
-    "portType": "6-Pin J1708",
-    "pins": 6,
-    "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
-  },
-  {
-    "year": 2002,
-    "make": "Western Star",
-    "portType": "6-Pin J1708",
-    "pins": 6,
-    "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
-  },
-  {
-    "year": 2003,
-    "make": "Western Star",
-    "portType": "6-Pin J1708",
-    "pins": 6,
-    "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
-  },
-  {
-    "year": 2004,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2005,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2006,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2007,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2008,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2009,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2010,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2011,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2012,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2013,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2014,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2015,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2016,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2017,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2018,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2019,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2020,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2021,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2022,
-    "make": "Western Star",
-    "portType": "9-Pin J1939",
-    "pins": 9,
-    "adapterRequired": false,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2023,
-    "make": "Western Star",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
-  },
-  {
-    "year": 2024,
-    "make": "Western Star",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
-  },
-  {
-    "year": 2025,
-    "make": "Western Star",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
-  },
-  {
-    "year": 2026,
-    "make": "Western Star",
-    "portType": "14-Pin",
-    "pins": 14,
-    "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
-  },
-  {
-    "year": 2000,
-    "make": "Hino/Isuzu",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2001,
-    "make": "Hino/Isuzu",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2002,
-    "make": "Hino/Isuzu",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2003,
-    "make": "Hino/Isuzu",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2004,
-    "make": "Hino/Isuzu",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2005,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2006,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2007,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2008,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2009,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2010,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2011,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2012,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2013,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2014,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2015,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2016,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2017,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2018,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2019,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2020,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2021,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2022,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2023,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2024,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2025,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2026,
-    "make": "Hino/Isuzu",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2000,
-    "make": "Light Duty",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2001,
-    "make": "Light Duty",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2002,
-    "make": "Light Duty",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2003,
-    "make": "Light Duty",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2004,
-    "make": "Light Duty",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2005,
-    "make": "Light Duty",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2006,
-    "make": "Light Duty",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2007,
-    "make": "Light Duty",
-    "portType": "Unknown",
-    "pins": null,
-    "adapterRequired": null,
-    "recommendedAdapter": null
-  },
-  {
-    "year": 2008,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2009,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2010,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2011,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2012,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2013,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2014,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2015,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2016,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2017,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2018,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2019,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2020,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2021,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2022,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2023,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2024,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2025,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
-  },
-  {
-    "year": 2026,
-    "make": "Light Duty",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "International CV Series trucks from 2018 on use a 16-pin OBD-II port.",
+      "RP1226 is standard on International HV/HX/LT/MV/RH from 2024 on.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
   },
   {
     "year": 2000,
@@ -1517,7 +1660,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some 2000 Volvo trucks already have a 9-pin J1939 port. Visually check before ordering."
+    ]
   },
   {
     "year": 2001,
@@ -1525,7 +1674,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some 2001 Volvo trucks already have a 9-pin J1939 port. Visually check before ordering."
+    ]
   },
   {
     "year": 2002,
@@ -1533,7 +1688,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some 2002 Volvo trucks already have a 9-pin J1939 port. Visually check before ordering."
+    ]
   },
   {
     "year": 2003,
@@ -1541,7 +1702,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some 2003 Volvo trucks already have a 9-pin J1939 port. Visually check before ordering."
+    ]
   },
   {
     "year": 2004,
@@ -1549,7 +1716,14 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some early builds may still have a 6-pin port. Count the pins in the cab.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2005,
@@ -1557,7 +1731,14 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some early builds may still have a 6-pin port. Count the pins in the cab.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2006,
@@ -1565,7 +1746,14 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some early builds may still have a 6-pin port. Count the pins in the cab.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2007,
@@ -1573,7 +1761,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2008,
@@ -1581,7 +1775,13 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2009,
@@ -1589,143 +1789,317 @@
     "portType": "9-Pin J1939",
     "pins": 9,
     "adapterRequired": false,
-    "recommendedAdapter": null
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2010,
     "make": "Volvo",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2011,
     "make": "Volvo",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2012,
     "make": "Volvo",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2013,
     "make": "Volvo",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "2013 is a transition year. Some 2013 Volvo trucks still use a 9-pin J1939 port. Visually verify before ordering.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2014,
     "make": "Volvo",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2015,
     "make": "Volvo",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2016,
     "make": "Volvo",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2017,
     "make": "Volvo",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2018,
     "make": "Volvo",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port."
+    ]
   },
   {
     "year": 2019,
     "make": "Volvo",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port.",
+      "Electric VNR and VNL trucks need the 16-pin harness only, not an RP1226 cable.",
+      "RP1226 is available on Volvo trucks from 2019 on. Samsara and Geotab list 2019+, Motive and Verizon list 2020+. The new VNL has two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2020,
     "make": "Volvo",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port.",
+      "Electric VNR and VNL trucks need the 16-pin harness only, not an RP1226 cable.",
+      "RP1226 is available on Volvo trucks from 2019 on. Samsara and Geotab list 2019+, Motive and Verizon list 2020+. The new VNL has two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2021,
     "make": "Volvo",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port.",
+      "Electric VNR and VNL trucks need the 16-pin harness only, not an RP1226 cable.",
+      "RP1226 is available on Volvo trucks from 2019 on. Samsara and Geotab list 2019+, Motive and Verizon list 2020+. The new VNL has two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2022,
     "make": "Volvo",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port.",
+      "Electric VNR and VNL trucks need the 16-pin harness only, not an RP1226 cable.",
+      "RP1226 is available on Volvo trucks from 2019 on. Samsara and Geotab list 2019+, Motive and Verizon list 2020+. The new VNL has two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2023,
     "make": "Volvo",
-    "portType": "14-Pin",
-    "pins": 14,
+    "portType": "16-Pin J1939",
+    "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port.",
+      "Electric VNR and VNL trucks need the 16-pin harness only, not an RP1226 cable.",
+      "RP1226 is available on Volvo trucks from 2019 on. Samsara and Geotab list 2019+, Motive and Verizon list 2020+. The new VNL has two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2024,
     "make": "Volvo",
-    "portType": "14-Pin",
-    "pins": 14,
+    "portType": "16-Pin J1939",
+    "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port.",
+      "Electric VNR and VNL trucks need the 16-pin harness only, not an RP1226 cable.",
+      "RP1226 is available on Volvo trucks from 2019 on. Samsara and Geotab list 2019+, Motive and Verizon list 2020+. The new VNL has two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2025,
     "make": "Volvo",
-    "portType": "14-Pin",
-    "pins": 14,
+    "portType": "16-Pin J1939",
+    "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port.",
+      "Electric VNR and VNL trucks need the 16-pin harness only, not an RP1226 cable.",
+      "RP1226 is available on Volvo trucks from 2019 on. Samsara and Geotab list 2019+, Motive and Verizon list 2020+. The new VNL has two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2026,
     "make": "Volvo",
-    "portType": "14-Pin",
-    "pins": 14,
+    "portType": "16-Pin J1939",
+    "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port.",
+      "Electric VNR and VNL trucks need the 16-pin harness only, not an RP1226 cable.",
+      "RP1226 is available on Volvo trucks from 2019 on. Samsara and Geotab list 2019+, Motive and Verizon list 2020+. The new VNL has two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
+  },
+  {
+    "year": 2027,
+    "make": "Volvo",
+    "portType": "16-Pin J1939",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Cummins-powered Volvos from 2004 on also have a 9-pin J1939 port.",
+      "Electric VNR and VNL trucks need the 16-pin harness only, not an RP1226 cable.",
+      "RP1226 is available on Volvo trucks from 2019 on. Samsara and Geotab list 2019+, Motive and Verizon list 2020+. The new VNL has two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2000,
@@ -1733,7 +2107,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some 2000 Mack trucks already have a 9-pin J1939 port. Visually check before ordering."
+    ]
   },
   {
     "year": 2001,
@@ -1741,7 +2121,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some 2001 Mack trucks already have a 9-pin J1939 port. Visually check before ordering."
+    ]
   },
   {
     "year": 2002,
@@ -1749,7 +2135,13 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some 2002 Mack trucks already have a 9-pin J1939 port. Visually check before ordering."
+    ]
   },
   {
     "year": 2003,
@@ -1757,190 +2149,2038 @@
     "portType": "6-Pin J1708",
     "pins": 6,
     "adapterRequired": true,
-    "recommendedAdapter": "6-Pin to 9-Pin"
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some 2003 Mack trucks already have a 9-pin J1939 port. Visually check before ordering."
+    ]
   },
   {
     "year": 2004,
     "make": "Mack",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some early builds may still have a 6-pin port. Count the pins in the cab."
+    ]
   },
   {
     "year": 2005,
     "make": "Mack",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some early builds may still have a 6-pin port. Count the pins in the cab."
+    ]
   },
   {
     "year": 2006,
     "make": "Mack",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some early builds may still have a 6-pin port. Count the pins in the cab."
+    ]
   },
   {
     "year": 2007,
     "make": "Mack",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2008,
     "make": "Mack",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2009,
     "make": "Mack",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2010,
     "make": "Mack",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2011,
     "make": "Mack",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2012,
     "make": "Mack",
-    "portType": "OBDII",
-    "pins": 16,
-    "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
   },
   {
     "year": 2013,
     "make": "Mack",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "2013 is a transition year. Some 2013 Mack trucks still use a 9-pin J1939 port. Visually verify before ordering."
+    ]
   },
   {
     "year": 2014,
     "make": "Mack",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work."
+    ]
   },
   {
     "year": 2015,
     "make": "Mack",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work."
+    ]
   },
   {
     "year": 2016,
     "make": "Mack",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work."
+    ]
   },
   {
     "year": 2017,
     "make": "Mack",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work."
+    ]
   },
   {
     "year": 2018,
     "make": "Mack",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "RP1226 is available on Mack trucks from 2018 on. Verizon lists 2018+, Geotab 2019+, Motive 2020+, Samsara Granite 2021+ and Anthem 2022+. New Pioneer and Anthem trucks have two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2019,
     "make": "Mack",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "RP1226 is available on Mack trucks from 2018 on. Verizon lists 2018+, Geotab 2019+, Motive 2020+, Samsara Granite 2021+ and Anthem 2022+. New Pioneer and Anthem trucks have two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2020,
     "make": "Mack",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "RP1226 is available on Mack trucks from 2018 on. Verizon lists 2018+, Geotab 2019+, Motive 2020+, Samsara Granite 2021+ and Anthem 2022+. New Pioneer and Anthem trucks have two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2021,
     "make": "Mack",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Mack MD Series trucks from 2021 on use a 9-pin J1939 port.",
+      "RP1226 is available on Mack trucks from 2018 on. Verizon lists 2018+, Geotab 2019+, Motive 2020+, Samsara Granite 2021+ and Anthem 2022+. New Pioneer and Anthem trucks have two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2022,
     "make": "Mack",
-    "portType": "OBDII",
+    "portType": "16-Pin J1939",
     "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "OBDII to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Mack MD Series trucks from 2021 on use a 9-pin J1939 port.",
+      "RP1226 is available on Mack trucks from 2018 on. Verizon lists 2018+, Geotab 2019+, Motive 2020+, Samsara Granite 2021+ and Anthem 2022+. New Pioneer and Anthem trucks have two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2023,
     "make": "Mack",
-    "portType": "14-Pin",
-    "pins": 14,
+    "portType": "16-Pin J1939",
+    "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Mack MD Series trucks from 2021 on use a 9-pin J1939 port.",
+      "RP1226 is available on Mack trucks from 2018 on. Verizon lists 2018+, Geotab 2019+, Motive 2020+, Samsara Granite 2021+ and Anthem 2022+. New Pioneer and Anthem trucks have two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2024,
     "make": "Mack",
-    "portType": "14-Pin",
-    "pins": 14,
+    "portType": "16-Pin J1939",
+    "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Mack MD Series trucks from 2021 on use a 9-pin J1939 port.",
+      "RP1226 is available on Mack trucks from 2018 on. Verizon lists 2018+, Geotab 2019+, Motive 2020+, Samsara Granite 2021+ and Anthem 2022+. New Pioneer and Anthem trucks have two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2025,
     "make": "Mack",
-    "portType": "14-Pin",
-    "pins": 14,
+    "portType": "16-Pin J1939",
+    "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Mack MD Series trucks from 2021 on use a 9-pin J1939 port.",
+      "RP1226 is available on Mack trucks from 2018 on. Verizon lists 2018+, Geotab 2019+, Motive 2020+, Samsara Granite 2021+ and Anthem 2022+. New Pioneer and Anthem trucks have two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
   },
   {
     "year": 2026,
     "make": "Mack",
-    "portType": "14-Pin",
-    "pins": 14,
+    "portType": "16-Pin J1939",
+    "pins": 16,
     "adapterRequired": true,
-    "recommendedAdapter": "14-Pin to 9-Pin"
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Mack MD Series trucks from 2021 on use a 9-pin J1939 port.",
+      "2026\u20132027 Mack Pioneer re-pinned the 16-pin port to add Ethernet/DoIP. On Pioneer, 14-pin RP1226 is the reliable ELD connection.",
+      "RP1226 is available on Mack trucks from 2018 on. Verizon lists 2018+, Geotab 2019+, Motive 2020+, Samsara Granite 2021+ and Anthem 2022+. New Pioneer and Anthem trucks have two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
+  },
+  {
+    "year": 2027,
+    "make": "Mack",
+    "portType": "16-Pin J1939",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "Volvo/Mack 16-Pin J1939 to 9-Pin",
+    "verifyPort": true,
+    "rp1226": true,
+    "greenType2": false,
+    "notes": [
+      "This 16-pin trapezoid port is NOT standard OBD-II. It carries J1939 on pins 3 and 11. Standard OBD-II CAN uses pins 6 and 14, so a generic OBD-II cable will not work.",
+      "Mack MD Series trucks from 2021 on use a 9-pin J1939 port.",
+      "2026\u20132027 Mack Pioneer re-pinned the 16-pin port to add Ethernet/DoIP. On Pioneer, 14-pin RP1226 is the reliable ELD connection.",
+      "RP1226 is available on Mack trucks from 2018 on. Verizon lists 2018+, Geotab 2019+, Motive 2020+, Samsara Granite 2021+ and Anthem 2022+. New Pioneer and Anthem trucks have two RP1226 connectors as standard.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool."
+    ]
+  },
+  {
+    "year": 2000,
+    "make": "Western Star",
+    "portType": "6-Pin J1708",
+    "pins": 6,
+    "adapterRequired": true,
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
+  },
+  {
+    "year": 2001,
+    "make": "Western Star",
+    "portType": "6-Pin J1708",
+    "pins": 6,
+    "adapterRequired": true,
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
+  },
+  {
+    "year": 2002,
+    "make": "Western Star",
+    "portType": "6-Pin J1708",
+    "pins": 6,
+    "adapterRequired": true,
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
+  },
+  {
+    "year": 2003,
+    "make": "Western Star",
+    "portType": "6-Pin J1708",
+    "pins": 6,
+    "adapterRequired": true,
+    "recommendedAdapter": "6-Pin to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some trucks from these years already have a 9-pin J1939 port. Visually check the cab before ordering."
+    ]
+  },
+  {
+    "year": 2004,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
+  },
+  {
+    "year": 2005,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
+  },
+  {
+    "year": 2006,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
+  },
+  {
+    "year": 2007,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
+  },
+  {
+    "year": 2008,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Some builds from this year still have a 6-pin J1708 port. Count the pins in the cab before ordering a cable."
+    ]
+  },
+  {
+    "year": 2009,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
+  },
+  {
+    "year": 2010,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
+  },
+  {
+    "year": 2011,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
+  },
+  {
+    "year": 2012,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
+  },
+  {
+    "year": 2013,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
+  },
+  {
+    "year": 2014,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
+  },
+  {
+    "year": 2015,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
+  },
+  {
+    "year": 2016,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": []
+  },
+  {
+    "year": 2017,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2018,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2019,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2020,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2021,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2022,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2023,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on 47X and 49X from 2023 on. 4700/4900 models use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2024,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on 47X and 49X from 2023 on. 4700/4900 models use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2025,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on 47X and 49X from 2023 on. 4700/4900 models use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2026,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on 47X and 49X from 2023 on. 4700/4900 models use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2027,
+    "make": "Western Star",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": false,
+    "rp1226": true,
+    "greenType2": true,
+    "notes": [
+      "RP1226 is available on 47X and 49X from 2023 on. 4700/4900 models use 9-pin.",
+      "The 14-pin RP1226 connector sits alongside the primary diagnostic port. It does not replace that port.",
+      "California Clean Truck Check still uses the primary 9-pin or 16-pin diagnostic port, not RP1226. RP1226 leaves that diagnostic port free for a shop scan tool.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2000,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2001,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2002,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2003,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2004,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2005,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2006,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2007,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2008,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2009,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2010,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2011,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2012,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2013,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "This is a dual-port era. Hino trucks are typically 16-pin OBD-II, but some builds use 9-pin J1939. Verify the port in the cab."
+    ]
+  },
+  {
+    "year": 2014,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Verify the port. 2016 and newer conventional models may use 9-pin J1939. Some 2014\u20132018 models have limited ELD data through standard OBD-II."
+    ]
+  },
+  {
+    "year": 2015,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Verify the port. 2016 and newer conventional models may use 9-pin J1939. Some 2014\u20132018 models have limited ELD data through standard OBD-II."
+    ]
+  },
+  {
+    "year": 2016,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Verify the port. 2016 and newer conventional models may use 9-pin J1939. Some 2014\u20132018 models have limited ELD data through standard OBD-II."
+    ]
+  },
+  {
+    "year": 2017,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Verify the port. 2016 and newer conventional models may use 9-pin J1939. Some 2014\u20132018 models have limited ELD data through standard OBD-II."
+    ]
+  },
+  {
+    "year": 2018,
+    "make": "Hino",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Verify the port. 2016 and newer conventional models may use 9-pin J1939. Some 2014\u20132018 models have limited ELD data through standard OBD-II."
+    ]
+  },
+  {
+    "year": 2019,
+    "make": "Hino",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "9-pin J1939 is the primary port on Hino L6, L7, and conventionals through 2027. Cab-over COE models often use 16-pin OBD-II. Visually inspect before ordering.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2020,
+    "make": "Hino",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "9-pin J1939 is the primary port on Hino L6, L7, and conventionals through 2027. Cab-over COE models often use 16-pin OBD-II. Visually inspect before ordering.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2021,
+    "make": "Hino",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "9-pin J1939 is the primary port on Hino L6, L7, and conventionals through 2027. Cab-over COE models often use 16-pin OBD-II. Visually inspect before ordering.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2022,
+    "make": "Hino",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "9-pin J1939 is the primary port on Hino L6, L7, and conventionals through 2027. Cab-over COE models often use 16-pin OBD-II. Visually inspect before ordering.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2023,
+    "make": "Hino",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "9-pin J1939 is the primary port on Hino L6, L7, and conventionals through 2027. Cab-over COE models often use 16-pin OBD-II. Visually inspect before ordering.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2024,
+    "make": "Hino",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "9-pin J1939 is the primary port on Hino L6, L7, and conventionals through 2027. Cab-over COE models often use 16-pin OBD-II. Visually inspect before ordering.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2025,
+    "make": "Hino",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "9-pin J1939 is the primary port on Hino L6, L7, and conventionals through 2027. Cab-over COE models often use 16-pin OBD-II. Visually inspect before ordering.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2026,
+    "make": "Hino",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "9-pin J1939 is the primary port on Hino L6, L7, and conventionals through 2027. Cab-over COE models often use 16-pin OBD-II. Visually inspect before ordering.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2027,
+    "make": "Hino",
+    "portType": "9-Pin J1939",
+    "pins": 9,
+    "adapterRequired": false,
+    "recommendedAdapter": null,
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": true,
+    "notes": [
+      "9-pin J1939 is the primary port on Hino L6, L7, and conventionals through 2027. Cab-over COE models often use 16-pin OBD-II. Visually inspect before ordering.",
+      "Newer trucks use a green Type 2 9-pin connector at 500 kbps. Modern ELDs plug in directly. Older black Type 1 250 kbps cables or devices, such as Garmin eLog, need a Type 2-to-Type 1 adapter or a green 9-pin cable."
+    ]
+  },
+  {
+    "year": 2000,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Verify the port. N-Series trucks are typically 16-pin. 2003\u20132004 F-Series FTR/FVR may use 9-pin J1939. Some pre-2008 builds needed a 3-wire hookup on legacy ELDs.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2001,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Verify the port. N-Series trucks are typically 16-pin. 2003\u20132004 F-Series FTR/FVR may use 9-pin J1939. Some pre-2008 builds needed a 3-wire hookup on legacy ELDs.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2002,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Verify the port. N-Series trucks are typically 16-pin. 2003\u20132004 F-Series FTR/FVR may use 9-pin J1939. Some pre-2008 builds needed a 3-wire hookup on legacy ELDs.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2003,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Verify the port. N-Series trucks are typically 16-pin. 2003\u20132004 F-Series FTR/FVR may use 9-pin J1939. Some pre-2008 builds needed a 3-wire hookup on legacy ELDs.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2004,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Verify the port. N-Series trucks are typically 16-pin. 2003\u20132004 F-Series FTR/FVR may use 9-pin J1939. Some pre-2008 builds needed a 3-wire hookup on legacy ELDs.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2005,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2006,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2007,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2008,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2009,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2010,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2011,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2012,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2013,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2014,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2015,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2016,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2017,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models.",
+      "2017\u20132024 diesel N-Series trucks with RPO I4H may need the Isuzu FMS port or a dedicated Isuzu cable for full ELD odometer data."
+    ]
+  },
+  {
+    "year": 2018,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models.",
+      "2017\u20132024 diesel N-Series trucks with RPO I4H may need the Isuzu FMS port or a dedicated Isuzu cable for full ELD odometer data."
+    ]
+  },
+  {
+    "year": 2019,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models.",
+      "2017\u20132024 diesel N-Series trucks with RPO I4H may need the Isuzu FMS port or a dedicated Isuzu cable for full ELD odometer data."
+    ]
+  },
+  {
+    "year": 2020,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models.",
+      "2017\u20132024 diesel N-Series trucks with RPO I4H may need the Isuzu FMS port or a dedicated Isuzu cable for full ELD odometer data."
+    ]
+  },
+  {
+    "year": 2021,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models.",
+      "2017\u20132024 diesel N-Series trucks with RPO I4H may need the Isuzu FMS port or a dedicated Isuzu cable for full ELD odometer data."
+    ]
+  },
+  {
+    "year": 2022,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models.",
+      "2017\u20132024 diesel N-Series trucks with RPO I4H may need the Isuzu FMS port or a dedicated Isuzu cable for full ELD odometer data."
+    ]
+  },
+  {
+    "year": 2023,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models.",
+      "2017\u20132024 diesel N-Series trucks with RPO I4H may need the Isuzu FMS port or a dedicated Isuzu cable for full ELD odometer data."
+    ]
+  },
+  {
+    "year": 2024,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models.",
+      "2017\u20132024 diesel N-Series trucks with RPO I4H may need the Isuzu FMS port or a dedicated Isuzu cable for full ELD odometer data."
+    ]
+  },
+  {
+    "year": 2025,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2026,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2027,
+    "make": "Isuzu",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "16-pin OBD-II is the primary port on N-Series NPR/NQR/NRR trucks.",
+      "F-Series FTR/FVR trucks frequently use 9-pin J1939, including 2023\u20132026 FTR models."
+    ]
+  },
+  {
+    "year": 2000,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "EPA required OBD-II on vehicles under 8,500 lb GVWR in 1996 for gas and 1997 for diesel, then phased in 8,500\u201314,000 lb GVWR from 2004 to 2008. Pre-2008 vehicles may use non-CAN protocols. ISO 15765-4 CAN became mandatory in 2008. Confirm ELD compatibility on pre-2008 or over 8,500 lb builds.",
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2001,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "EPA required OBD-II on vehicles under 8,500 lb GVWR in 1996 for gas and 1997 for diesel, then phased in 8,500\u201314,000 lb GVWR from 2004 to 2008. Pre-2008 vehicles may use non-CAN protocols. ISO 15765-4 CAN became mandatory in 2008. Confirm ELD compatibility on pre-2008 or over 8,500 lb builds.",
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2002,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "EPA required OBD-II on vehicles under 8,500 lb GVWR in 1996 for gas and 1997 for diesel, then phased in 8,500\u201314,000 lb GVWR from 2004 to 2008. Pre-2008 vehicles may use non-CAN protocols. ISO 15765-4 CAN became mandatory in 2008. Confirm ELD compatibility on pre-2008 or over 8,500 lb builds.",
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2003,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "EPA required OBD-II on vehicles under 8,500 lb GVWR in 1996 for gas and 1997 for diesel, then phased in 8,500\u201314,000 lb GVWR from 2004 to 2008. Pre-2008 vehicles may use non-CAN protocols. ISO 15765-4 CAN became mandatory in 2008. Confirm ELD compatibility on pre-2008 or over 8,500 lb builds.",
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2004,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "EPA required OBD-II on vehicles under 8,500 lb GVWR in 1996 for gas and 1997 for diesel, then phased in 8,500\u201314,000 lb GVWR from 2004 to 2008. Pre-2008 vehicles may use non-CAN protocols. ISO 15765-4 CAN became mandatory in 2008. Confirm ELD compatibility on pre-2008 or over 8,500 lb builds.",
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2005,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "EPA required OBD-II on vehicles under 8,500 lb GVWR in 1996 for gas and 1997 for diesel, then phased in 8,500\u201314,000 lb GVWR from 2004 to 2008. Pre-2008 vehicles may use non-CAN protocols. ISO 15765-4 CAN became mandatory in 2008. Confirm ELD compatibility on pre-2008 or over 8,500 lb builds.",
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2006,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "EPA required OBD-II on vehicles under 8,500 lb GVWR in 1996 for gas and 1997 for diesel, then phased in 8,500\u201314,000 lb GVWR from 2004 to 2008. Pre-2008 vehicles may use non-CAN protocols. ISO 15765-4 CAN became mandatory in 2008. Confirm ELD compatibility on pre-2008 or over 8,500 lb builds.",
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2007,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "EPA required OBD-II on vehicles under 8,500 lb GVWR in 1996 for gas and 1997 for diesel, then phased in 8,500\u201314,000 lb GVWR from 2004 to 2008. Pre-2008 vehicles may use non-CAN protocols. ISO 15765-4 CAN became mandatory in 2008. Confirm ELD compatibility on pre-2008 or over 8,500 lb builds.",
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2008,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2009,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2010,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2011,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2012,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2013,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2014,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2015,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2016,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2017,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2018,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2019,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2020,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2021,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2022,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2023,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2024,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2025,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2026,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
+  },
+  {
+    "year": 2027,
+    "make": "Light Duty",
+    "portType": "OBDII",
+    "pins": 16,
+    "adapterRequired": true,
+    "recommendedAdapter": "OBDII to 9-Pin",
+    "verifyPort": true,
+    "rp1226": false,
+    "greenType2": false,
+    "notes": [
+      "Ford F-650/F-750 and GM 4500+ trucks can use 9-pin J1939, or 6-pin on older F-650/F-750 models, depending on the engine.",
+      "Ram ProMaster vans from 2014 on use 16-pin OBD-II. Some ELDs need a dedicated Y-cable.",
+      "Mercedes Sprinter vans use 16-pin OBD-II. Optional PSM is available from 2019 on."
+    ]
   }
 ]

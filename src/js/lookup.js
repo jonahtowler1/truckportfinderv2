@@ -6,7 +6,8 @@ const MAKE_ORDER = [
   "Volvo",
   "Mack",
   "Western Star",
-  "Hino/Isuzu",
+  "Hino",
+  "Isuzu",
   "Light Duty",
 ];
 
@@ -15,7 +16,7 @@ function makeSlug(make) {
 }
 
 function displayMake(make) {
-  return make === "Hino/Isuzu" ? "Hino / Isuzu" : make;
+  return make;
 }
 
 async function initLookup() {
