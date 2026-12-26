@@ -68,6 +68,58 @@ if (!homepage.includes("Find my port")) fail("Homepage is missing lookup button"
 if (!homepage.includes('"@type":"WebSite"')) fail("Homepage is missing WebSite JSON-LD");
 if (!homepage.includes('property="og:image"')) fail("Homepage is missing og:image");
 
+function selectInnerHtml(html, id) {
+  const match = html.match(new RegExp(`<select[^>]*id="${id}"[^>]*>([\\s\\S]*?)</select>`));
+  return match ? match[1] : "";
+}
+
+function optionValues(selectHtml) {
+  return [...selectHtml.matchAll(/<option\b([^>]*)>(.*?)<\/option>/g)].map((match) => {
+    const value = match[1].match(/\bvalue="([^"]*)"/);
+    return { value: value ? value[1] : "", label: match[2], attrs: match[1] };
+  });
+}
+
+const expectedMakes = [...MAKE_ORDER];
+const extraMakes = [...new Set(trucks.map((row) => row.make))]
+  .filter((make) => !MAKE_ORDER.includes(make))
+  .sort((a, b) => a.localeCompare(b));
+expectedMakes.push(...extraMakes);
+const expectedYears = [...new Set(trucks.map((row) => row.year))].sort((a, b) => b - a).map(String);
+
+const makeOptions = optionValues(selectInnerHtml(homepage, "make"));
+const yearOptions = optionValues(selectInnerHtml(homepage, "year"));
+if (!makeOptions[0] || makeOptions[0].value !== "" || !/\bdisabled\b/.test(makeOptions[0].attrs) || !/\bselected\b/.test(makeOptions[0].attrs) || makeOptions[0].label !== "Select make") {
+  fail("Homepage make select is missing the disabled Select make placeholder");
+}
+if (!yearOptions[0] || yearOptions[0].value !== "" || !/\bdisabled\b/.test(yearOptions[0].attrs) || !/\bselected\b/.test(yearOptions[0].attrs) || yearOptions[0].label !== "Select year") {
+  fail("Homepage year select is missing the disabled Select year placeholder");
+}
+const makeValues = makeOptions.slice(1).map((option) => option.value);
+const yearValues = yearOptions.slice(1).map((option) => option.value);
+if (makeValues.join("|") !== expectedMakes.join("|")) {
+  fail(`Homepage make options are ${makeValues.join(", ") || "(empty)"}; expected ${expectedMakes.join(", ")}`);
+}
+if (yearValues.join("|") !== expectedYears.join("|")) {
+  fail(`Homepage year options are ${yearValues.join(", ") || "(empty)"}; expected ${expectedYears.join(", ")}`);
+}
+if (makeValues.length !== 10) fail(`Expected 10 static make options, found ${makeValues.length}`);
+if (yearValues.length !== 28) fail(`Expected 28 static year options, found ${yearValues.length}`);
+
+const lookupJs = await readFile(path.join(dist, "assets/lookup.js"), "utf8");
+if (lookupJs.includes("fetch(") || lookupJs.includes("truck-ports.json")) {
+  fail("lookup.js still fetches truck-ports.json to populate the dropdowns");
+}
+const sessionCalls = [...lookupJs.matchAll(/sessionStorage\.(getItem|setItem)\(/g)];
+if (!sessionCalls.length) fail("lookup.js no longer reads or writes sessionStorage");
+for (const match of sessionCalls) {
+  const before = lookupJs.slice(Math.max(0, match.index - 80), match.index);
+  if (!/try\s*\{[\s\S]*$/.test(before)) {
+    fail("lookup.js sessionStorage calls are not wrapped in try/catch");
+    break;
+  }
+}
+
 const unknownRows = trucks.filter(isUnknown);
 if (unknownRows.length !== 0) fail(`Expected 0 unknown rows, found ${unknownRows.length}`);
 

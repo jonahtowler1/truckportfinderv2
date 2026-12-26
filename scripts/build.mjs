@@ -43,7 +43,14 @@ const art = await loadArt(root);
 const privacyEmail = contactEmail(siteConfig);
 
 function sortMakes(makes) {
-  return [...makes].sort((a, b) => MAKE_ORDER.indexOf(a) - MAKE_ORDER.indexOf(b));
+  return [...makes].sort((a, b) => {
+    const ai = MAKE_ORDER.indexOf(a);
+    const bi = MAKE_ORDER.indexOf(b);
+    if (ai === -1 && bi === -1) return a.localeCompare(b);
+    if (ai === -1) return 1;
+    if (bi === -1) return -1;
+    return ai - bi;
+  });
 }
 
 const makes = sortMakes([...new Set(trucks.map((row) => row.make))]);
@@ -331,7 +338,22 @@ function knownPanels(row, { matched = false, portType = row.portType, includeFaq
   ${includeVerify && !matched ? verifySheet(row) : ""}`;
 }
 
+function lookupMakeOptions(makeList) {
+  return [`<option value="" disabled selected>Select make</option>`]
+    .concat(makeList.map((make) => `<option value="${escapeHtml(make)}">${escapeHtml(displayMake(make))}</option>`))
+    .join("");
+}
+
+function lookupYearOptions(years) {
+  return [`<option value="" disabled selected>Select year</option>`]
+    .concat(years.map((year) => `<option value="${year}">${year}</option>`))
+    .join("");
+}
+
 function homepage() {
+  const lookupYears = [...new Set(trucks.map((row) => row.year))].sort((a, b) => b - a);
+  const makeOptions = lookupMakeOptions(makes);
+  const yearOptions = lookupYearOptions(lookupYears);
   const makeBlocks = makes.map((make) => {
     const groups = groupTransitions(byMake[make]);
     const years = [...byMake[make]].sort((a, b) => b.year - a.year)
@@ -352,8 +374,8 @@ function homepage() {
     <div class="hero"><div><h1>Find your truck’s<br>diagnostic port</h1><p>Check your port type and see if your ELD needs an adapter.</p></div>${art.tractor}</div>
     <form class="card lookup" id="lookup-form" aria-label="Truck lookup">
       <div class="fields">
-        <label>Make<span class="select"><select required name="make" id="make"><option value="" disabled selected>Select make</option></select>${icon("down")}</span></label>
-        <label>Year<span class="select"><select required name="year" id="year"><option value="" disabled selected>Select year</option></select>${icon("down")}</span></label>
+        <label>Make<span class="select"><select required name="make" id="make">${makeOptions}</select>${icon("down")}</span></label>
+        <label>Year<span class="select"><select required name="year" id="year">${yearOptions}</select>${icon("down")}</span></label>
         <button class="action find" type="submit">${icon("search")}Find my port</button>
       </div>
     </form>
