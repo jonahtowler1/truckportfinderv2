@@ -169,7 +169,6 @@ function layout({ title, description, path: pagePath, body, extraHead = "", scri
       <a href="/privacy/">Privacy Policy</a>
       <a href="/disclosure/">Affiliate Disclosure</a>
     </nav>
-    <p class="disclosure">${escapeHtml(AMAZON_ASSOCIATE_STATEMENT)}</p>
   </footer>
   ${scripts}
 </body>

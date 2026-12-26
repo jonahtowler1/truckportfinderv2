@@ -322,8 +322,9 @@ for (const file of htmlFiles) {
   if (!html.includes('href="/about/"') || !html.includes('href="/privacy/"') || !html.includes('href="/disclosure/"')) {
     fail(`Missing legal footer links in ${path.relative(dist, file)}`);
   }
-  if (!html.includes("As an Amazon Associate I earn from qualifying purchases.")) {
-    fail(`Missing Amazon Associate statement in ${path.relative(dist, file)}`);
+  const footer = html.match(/<footer[\s\S]*?<\/footer>/);
+  if (footer && footer[0].includes("As an Amazon Associate I earn from qualifying purchases.")) {
+    fail(`Footer still includes the Amazon Associate statement in ${path.relative(dist, file)}`);
   }
   if (/\[(?:TO BE CONFIRMED|EMAIL|CONTACT)[^\]]*\]/i.test(html)) {
     fail(`Placeholder brackets in ${path.relative(dist, file)}`);
