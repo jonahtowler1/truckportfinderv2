@@ -34,9 +34,17 @@ To turn a link on, set either:
 - `url` to a full Amazon Associates URL, or
 - `asin` plus `amazonAssociateTag`
 
-When an Amazon affiliate URL is active, the site shows the disclosure from that same file.
+When an Amazon affiliate URL is active, the site shows an affiliate-link badge next to the button and the disclosure from that same file.
+
+The shared footer always includes the Amazon Associates statement: `As an Amazon Associate I earn from qualifying purchases.`
 
 Do not add Rand McNally part numbers or branding.
+
+## Legal pages and contact email
+
+The site generates `/about/`, `/privacy/`, and `/disclosure/`.
+
+Set `contactEmail` in `data/site-config.json` to show a mailto link on the privacy page. Leave it blank to keep a clean contact section with no placeholder address.
 
 ## Connect to Netlify
 

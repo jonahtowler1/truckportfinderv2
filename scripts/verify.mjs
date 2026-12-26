@@ -36,6 +36,9 @@ if (!(await exists("sitemap.xml"))) fail("Missing sitemap.xml");
 if (!(await exists("robots.txt"))) fail("Missing robots.txt");
 if (!(await exists("og.png"))) fail("Missing og.png");
 if (!(await exists("ports/index.html"))) fail("Missing ports index");
+if (!(await exists("about/index.html"))) fail("Missing about page");
+if (!(await exists("privacy/index.html"))) fail("Missing privacy page");
+if (!(await exists("disclosure/index.html"))) fail("Missing disclosure page");
 
 for (const make of MAKE_ORDER) {
   if (!(await exists(`${makeSlug(make)}/index.html`))) fail(`Missing make hub ${make}`);
@@ -104,14 +107,92 @@ if (!olderNine.includes("RP1226")) fail("2018 Freightliner is missing RP1226 cal
 const portGuide = await readFile(path.join(dist, "ports/9-pin-j1939/index.html"), "utf8");
 if (!portGuide.includes('"@type":"HowTo"')) fail("Port guide is missing HowTo JSON-LD");
 
+const legalPages = [
+  {
+    rel: "privacy/index.html",
+    canonical: "https://truckportfinder.com/privacy/",
+    required: [
+      "no user accounts",
+      "Netlify",
+      "privacy-friendly analytics",
+      "Amazon or ELD providers",
+      "Privacy questions",
+    ],
+  },
+  {
+    rel: "disclosure/index.html",
+    canonical: "https://truckportfinder.com/disclosure/",
+    required: [
+      "As an Amazon Associate I earn from qualifying purchases.",
+      "at no extra cost",
+      "truck compatibility",
+      "does not hardcode product prices",
+    ],
+  },
+  {
+    rel: "about/index.html",
+    canonical: "https://truckportfinder.com/about/",
+    required: [
+      "U.S. truck drivers, owner-operators, and diesel mechanics",
+      "How to verify a cab port before ordering",
+    ],
+  },
+];
+
+for (const page of legalPages) {
+  const html = await readFile(path.join(dist, page.rel), "utf8");
+  if (!html.includes(`rel="canonical" href="${page.canonical}"`)) {
+    fail(`${page.rel} is missing canonical ${page.canonical}`);
+  }
+  if (!html.includes('property="og:image" content="https://truckportfinder.com/og.png"')) {
+    fail(`${page.rel} is missing og:image`);
+  }
+  if (!html.includes('"@type":"BreadcrumbList"')) {
+    fail(`${page.rel} is missing BreadcrumbList JSON-LD`);
+  }
+  for (const snippet of page.required) {
+    if (!html.toLowerCase().includes(snippet.toLowerCase())) {
+      fail(`${page.rel} is missing required copy: ${snippet}`);
+    }
+  }
+}
+
+const privacyHtml = await readFile(path.join(dist, "privacy/index.html"), "utf8");
+const siteConfig = JSON.parse(await readFile(path.join(root, "data/site-config.json"), "utf8"));
+const configuredEmail = String(siteConfig.contactEmail || "").trim();
+if (!configuredEmail) {
+  if (privacyHtml.includes("mailto:")) fail("Privacy page shows a mailto link while contactEmail is blank");
+  if (!privacyHtml.includes("does not currently list a public contact email")) {
+    fail("Privacy page is missing the blank-contact section");
+  }
+}
+
+const affiliates = JSON.parse(await readFile(path.join(root, "data/affiliate-links.json"), "utf8"));
+const affiliateItems = [
+  ...Object.values(affiliates.adapters || {}),
+  ...Object.values(affiliates.accessories || {}),
+  ...(affiliates.eldSolutions || []),
+];
+const configuredAffiliate = affiliateItems.some((item) => item.url || (item.asin && affiliates.amazonAssociateTag));
+if (!configuredAffiliate) {
+  const yearHtml = await readFile(path.join(dist, "freightliner/2002/index.html"), "utf8");
+  if (yearHtml.includes("Check price on Amazon") || yearHtml.includes("Affiliate link")) {
+    fail("Unconfigured affiliate buttons or badges are visible on a year page");
+  }
+}
+
 const sitemap = await readFile(path.join(dist, "sitemap.xml"), "utf8");
 const robots = await readFile(path.join(dist, "robots.txt"), "utf8");
 if (!robots.includes("https://truckportfinder.com/sitemap.xml")) fail("robots.txt does not point to sitemap");
 
 const sitemapUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => match[1]);
-const expectedSitemap = 1 + 1 + 4 + 9 + (243 - 13);
+const expectedSitemap = 1 + 1 + 4 + 9 + (243 - 13) + 3;
 if (sitemapUrls.length !== expectedSitemap) {
   fail(`Expected ${expectedSitemap} sitemap URLs, found ${sitemapUrls.length}`);
+}
+for (const pathName of ["/about/", "/privacy/", "/disclosure/"]) {
+  const url = `https://truckportfinder.com${pathName}`;
+  if (!sitemapUrls.includes(url)) fail(`Sitemap is missing ${url}`);
 }
 for (const row of unknownRows) {
   const url = `https://truckportfinder.com${yearPath(row.make, row.year)}`;
@@ -130,6 +211,15 @@ for (const file of htmlFiles) {
   }
   if (html.includes("Shopping link not configured")) {
     fail(`Placeholder affiliate copy in ${path.relative(dist, file)}`);
+  }
+  if (!html.includes('href="/about/"') || !html.includes('href="/privacy/"') || !html.includes('href="/disclosure/"')) {
+    fail(`Missing legal footer links in ${path.relative(dist, file)}`);
+  }
+  if (!html.includes("As an Amazon Associate I earn from qualifying purchases.")) {
+    fail(`Missing Amazon Associate statement in ${path.relative(dist, file)}`);
+  }
+  if (/\[(?:TO BE CONFIRMED|EMAIL|CONTACT)[^\]]*\]/i.test(html)) {
+    fail(`Placeholder brackets in ${path.relative(dist, file)}`);
   }
   for (const match of html.matchAll(/href="([^"]+)"/g)) {
     hrefs.push({ file, href: match[1] });

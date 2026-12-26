@@ -1,6 +1,8 @@
 export const SITE_URL = "https://truckportfinder.com";
 export const SITE_NAME = "Truck Port Finder";
 export const OG_IMAGE = `${SITE_URL}/og.png`;
+export const AMAZON_ASSOCIATE_STATEMENT = "As an Amazon Associate I earn from qualifying purchases.";
+export const LEGAL_UPDATED = "December 26, 2026";
 
 export const MAKE_ORDER = [
   "Freightliner",
@@ -189,16 +191,9 @@ export function affiliateHref(item, config) {
   return "";
 }
 
-export function affiliateEnabled(config) {
-  const items = [
-    ...Object.values(config.adapters || {}),
-    ...Object.values(config.accessories || {}),
-    ...(config.eldSolutions || []),
-  ];
-  return items.some((item) => {
-    const href = affiliateHref(item, config);
-    return Boolean(href) && /amazon\./i.test(href);
-  });
+export function contactEmail(config) {
+  const email = String(config?.contactEmail || "").trim();
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? email : "";
 }
 
 export function groupTransitions(rows) {

@@ -5,6 +5,8 @@ import {
   SITE_NAME,
   SITE_URL,
   OG_IMAGE,
+  AMAZON_ASSOCIATE_STATEMENT,
+  LEGAL_UPDATED,
   MAKE_ORDER,
   HEAVY_MAKES,
   PORTS,
@@ -19,7 +21,7 @@ import {
   makePath,
   portPath,
   affiliateHref,
-  affiliateEnabled,
+  contactEmail,
   groupTransitions,
   eraLabel,
   cabCopy,
@@ -35,8 +37,9 @@ const dist = path.join(root, "dist");
 
 const trucks = JSON.parse(await readFile(path.join(root, "data/truck-ports.json"), "utf8"));
 const affiliates = JSON.parse(await readFile(path.join(root, "data/affiliate-links.json"), "utf8"));
+const siteConfig = JSON.parse(await readFile(path.join(root, "data/site-config.json"), "utf8"));
 const art = await loadArt(root);
-const showDisclosure = affiliateEnabled(affiliates);
+const privacyEmail = contactEmail(siteConfig);
 
 function sortMakes(makes) {
   return [...makes].sort((a, b) => MAKE_ORDER.indexOf(a) - MAKE_ORDER.indexOf(b));
@@ -58,14 +61,25 @@ function face(portType) {
   return port ? art[port.art] : "";
 }
 
+function paidLinkBadge() {
+  return `<span class="paid-link">Affiliate link</span>`;
+}
+
 function buyButton(item, label = "Check price on Amazon") {
   const href = affiliateHref(item, affiliates);
   if (!href) return "";
-  return `<a class="action" rel="sponsored noopener" target="_blank" href="${escapeHtml(href)}">${escapeHtml(label)} ${icon("right")}</a>`;
+  return `<div class="cta-row"><a class="action" rel="sponsored noopener" target="_blank" href="${escapeHtml(href)}">${escapeHtml(label)} ${icon("right")}</a>${paidLinkBadge()}</div>`;
+}
+
+function outboundLink(item, label, { sponsored = true } = {}) {
+  const href = affiliateHref(item, affiliates);
+  if (!href) return "";
+  const rel = sponsored ? "sponsored noopener" : "noopener";
+  return `<div class="inline-cta"><a class="inline" href="${escapeHtml(href)}" rel="${rel}" target="_blank">${escapeHtml(label)} ${icon("right")}</a>${paidLinkBadge()}</div>`;
 }
 
 function disclosure() {
-  return showDisclosure ? `<p class="disclosure">${escapeHtml(affiliates.disclosure)}</p>` : "";
+  return `<p class="disclosure">Affiliate link. Truck Port Finder may earn a commission if you buy through this link, at no extra cost to you. <a href="/disclosure/">Affiliate disclosure</a></p>`;
 }
 
 function faqBlock(faqs) {
@@ -135,10 +149,17 @@ function layout({ title, description, path: pagePath, body, extraHead = "", scri
     ${body}
   </main>
   <footer class="wrap">
-    <span>Truck Port Finder</span>
-    <a href="#top">Back to top ${icon("up")}</a>
+    <div class="foot-top">
+      <span>Truck Port Finder</span>
+      <a href="#top">Back to top ${icon("up")}</a>
+    </div>
+    <nav class="foot-links" aria-label="Site">
+      <a href="/about/">About</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/disclosure/">Affiliate Disclosure</a>
+    </nav>
+    <p class="disclosure">${escapeHtml(AMAZON_ASSOCIATE_STATEMENT)}</p>
   </footer>
-  ${showDisclosure ? `<div class="wrap"><p class="disclosure">${escapeHtml(affiliates.disclosure)}</p></div>` : ""}
   ${scripts}
 </body>
 </html>
@@ -173,7 +194,7 @@ function adapterCard(portType) {
     <div class="row"><div><div class="eyebrow">Recommended adapter</div><h2>${escapeHtml(port.name)} → 9-Pin ELD</h2></div>${cable}</div>
     <ul class="notes">${notes.map((text) => `<li>${icon("check")}${escapeHtml(text)}</li>`).join("")}</ul>
     ${buyButton(item)}
-    ${disclosure()}
+    ${affiliateHref(item, affiliates) ? disclosure() : ""}
   </section>`;
 }
 
@@ -194,13 +215,14 @@ function helpfulCard() {
   const splitterHref = affiliateHref(splitter, affiliates);
   const readerHref = affiliateHref(reader, affiliates);
   const eldHref = affiliateHref(eld, affiliates);
+  const hasPaidLink = Boolean(splitterHref || readerHref || eldHref);
   return `<section class="card assist">
     <h2>Helpful in the cab</h2>
     <div class="row"><div><h3>${escapeHtml(splitter?.label || "9-pin Y-splitter")}</h3><p>${escapeHtml(splitter?.summary || "")}</p></div>${art["cable-y"]}</div>
-    ${splitterHref ? `<a class="inline" href="${escapeHtml(splitterHref)}" rel="sponsored noopener" target="_blank">View 9-pin Y-splitter ${icon("right")}</a>` : ""}
-    ${readerHref ? `<a class="inline" href="${escapeHtml(readerHref)}" rel="sponsored noopener" target="_blank">${escapeHtml(reader.label)} ${icon("right")}</a>` : ""}
-    ${eldHref ? `<a class="inline" href="${escapeHtml(eldHref)}" rel="noopener" target="_blank">${escapeHtml(eld.label)} ${icon("right")}</a>` : `<p class="inline">${escapeHtml(eld?.label || "Need an ELD for this truck?")}</p>`}
-    ${disclosure()}
+    ${outboundLink(splitter, "View 9-pin Y-splitter")}
+    ${outboundLink(reader, reader?.label || "J1939 diesel code reader")}
+    ${eldHref ? outboundLink(eld, eld.label) : `<p class="inline">${escapeHtml(eld?.label || "Need an ELD for this truck?")}</p>`}
+    ${hasPaidLink ? disclosure() : ""}
   </section>`;
 }
 
@@ -505,6 +527,151 @@ function portPage(portType) {
   });
 }
 
+function legalCrumbs(name, pagePath) {
+  return jsonLd({
+    "@context": "https://schema.org",
+    "@graph": [crumbs([{ name: "Home", path: "/" }, { name, path: pagePath }])],
+  });
+}
+
+function privacyContactSection() {
+  if (privacyEmail) {
+    return `<p>For privacy or data questions, email <a class="inline" href="mailto:${escapeHtml(privacyEmail)}">${escapeHtml(privacyEmail)}</a>.</p>`;
+  }
+  return `<p>This site does not currently list a public contact email. When a contact address is published, it will appear in this section. Until then, this policy and the <a href="/disclosure/">affiliate disclosure</a> describe how Truck Port Finder handles information.</p>`;
+}
+
+function aboutPage() {
+  const body = `<div class="page legal">
+    <p class="eyebrow">About this site</p>
+    <h1>About Truck Port Finder</h1>
+    <p class="lead">A free lookup for the diagnostic port in a commercial truck cab, so you can confirm the connector before you order an ELD cable.</p>
+    <div class="stack-cards">
+      <section class="card info">
+        <h2>What this site does</h2>
+        <p>Truck Port Finder helps you look up a truck diagnostic port by make and year. After you pick a truck, the page shows the connector this guide lists for that year, where to look in the cab, and whether a 9-pin ELD usually needs an adapter.</p>
+        <p>The site covers common U.S. makes from 2000 through 2026, plus visual guides for 6-pin J1708, 9-pin J1939, 14-pin RP1226, and 16-pin OBD-II.</p>
+      </section>
+      <section class="card info">
+        <h2>Who it is built for</h2>
+        <p>This site is built for U.S. truck drivers, owner-operators, and diesel mechanics who need to figure out a cab diagnostic port and the matching ELD adapter quickly.</p>
+        <p>It is a field reference. It does not replace the truck’s service information or your ELD provider’s vehicle list.</p>
+      </section>
+      <section class="card info">
+        <h2>How to verify a cab port before ordering</h2>
+        <ol>
+          <li>Look up the make and year, then read the location notes for that truck.</li>
+          <li>Find the diagnostic connector in the cab. On many trucks it sits on the lower dash, near the steering column or the driver’s kick panel.</li>
+          <li>Count every pin position on the face of the connector, including empty cavities. Ignore keyways and mounting tabs.</li>
+          <li>Compare the socket with the drawings in the <a href="/ports/">port guides</a>. A round 6-pin, round 9-pin, rectangular 14-pin, and trapezoid 16-pin connector do not interchange.</li>
+          <li>If the year page says the port is not confirmed, match the connector in the cab to the 6-pin, 9-pin, or 16-pin faces before you choose a cable.</li>
+          <li>Confirm cable and protocol support with your ELD provider before you order. A matching plug shape alone does not guarantee the device will talk to the truck.</li>
+        </ol>
+        <p>Trucks built near a model-year change can have a different connector than the year list. Always match the socket in the cab.</p>
+      </section>
+      <section class="card info">
+        <h2>How recommendations are chosen</h2>
+        <p>Port notes and adapter guidance are based on truck compatibility: the connector type, pin count, and whether a 9-pin ELD typically needs a harness. See the <a href="/disclosure/">affiliate disclosure</a> for how shopping links work, and the <a href="/privacy/">privacy policy</a> for how this site handles information.</p>
+      </section>
+    </div>
+  </div>`;
+
+  return layout({
+    title: "About Truck Port Finder | Diagnostic Port Lookup for Drivers and Mechanics",
+    description: "Truck Port Finder helps U.S. truck drivers, owner-operators, and diesel mechanics identify a cab diagnostic port and confirm the matching ELD adapter before ordering.",
+    path: "/about/",
+    body,
+    extraHead: legalCrumbs("About", "/about/"),
+  });
+}
+
+function privacyPage() {
+  const body = `<div class="page legal">
+    <p class="eyebrow">Privacy</p>
+    <h1>Privacy Policy</h1>
+    <p class="lead">This policy explains what Truck Port Finder does with information when you use truckportfinder.com. Last updated ${escapeHtml(LEGAL_UPDATED)}.</p>
+    <div class="stack-cards">
+      <section class="card info">
+        <h2>The short version</h2>
+        <p>Truck Port Finder is a static informational website. There are no user accounts and no sign-up forms. This site does not ask for your name, email, phone number, or payment details, and it does not sell personal information.</p>
+      </section>
+      <section class="card info">
+        <h2>What stays on your device</h2>
+        <p>The homepage lookup can remember the last make and year you selected in your browser’s session storage. That stays on your device so the form is easier to reuse. It is not sent to Truck Port Finder as an account record.</p>
+      </section>
+      <section class="card info">
+        <h2>Hosting and server logs</h2>
+        <p>The site is hosted on Netlify as static files. Like most websites, the host keeps standard server and access logs. Those logs can include technical details such as IP address, browser type, requested page, and the date and time of the request. They are used to deliver the site, keep it secure, and diagnose problems.</p>
+      </section>
+      <section class="card info">
+        <h2>Analytics</h2>
+        <p>Truck Port Finder may use optional privacy-friendly analytics to understand traffic, such as which pages are visited. If analytics are enabled, they are used to measure site use, not to sell personal information or build advertising profiles.</p>
+      </section>
+      <section class="card info">
+        <h2>Affiliate and partner links</h2>
+        <p>Some pages include links to Amazon or ELD providers. If you click one of those links, you leave Truck Port Finder and go to that company’s site. Those sites set their own cookies and follow their own privacy policies. Truck Port Finder does not control cookies or data practices on Amazon, ELD provider sites, or other third-party pages.</p>
+        <p>Read the <a href="/disclosure/">affiliate disclosure</a> for how those links work.</p>
+      </section>
+      <section class="card info">
+        <h2>Cookies and browser controls</h2>
+        <p>Truck Port Finder does not use account cookies, because there are no accounts. Your browser still lets you block or delete cookies, clear site data, and control storage used by websites you visit. Blocking cookies on this site should not stop you from looking up a truck port. Third-party sites you open from a shopping or ELD link have their own cookie settings.</p>
+      </section>
+      <section class="card info">
+        <h2>Privacy questions</h2>
+        ${privacyContactSection()}
+      </section>
+    </div>
+  </div>`;
+
+  return layout({
+    title: "Privacy Policy | Truck Port Finder",
+    description: "Truck Port Finder is a static site with no user accounts. Learn how hosting logs, optional analytics, and third-party affiliate links work.",
+    path: "/privacy/",
+    body,
+    extraHead: legalCrumbs("Privacy Policy", "/privacy/"),
+  });
+}
+
+function disclosurePage() {
+  const body = `<div class="page legal">
+    <p class="eyebrow">Shopping links</p>
+    <h1>Affiliate Disclosure</h1>
+    <p class="lead">This page explains how Truck Port Finder may earn money from some outbound links. Last updated ${escapeHtml(LEGAL_UPDATED)}.</p>
+    <div class="associate-callout">
+      <p>${escapeHtml(AMAZON_ASSOCIATE_STATEMENT)}</p>
+    </div>
+    <div class="stack-cards">
+      <section class="card info">
+        <h2>How commissions work</h2>
+        <p>Truck Port Finder may earn a commission when you click a link to Amazon or an ELD partner program and then buy a qualifying product or service. That commission comes from the retailer or partner. You do not pay extra because you used a link on this site.</p>
+        <p>When a shopping or partner link is shown, it is marked as an affiliate link next to the button or text link.</p>
+      </section>
+      <section class="card info">
+        <h2>Recommendations are based on the truck</h2>
+        <p>Port notes and adapter recommendations are based on truck compatibility: the diagnostic connector, pin count, and whether a 9-pin ELD typically needs a matching harness. They are not ranked by commission rate.</p>
+        <p>Always confirm the socket in the cab and check compatibility with your ELD provider before you order.</p>
+      </section>
+      <section class="card info">
+        <h2>Prices and availability</h2>
+        <p>Truck Port Finder does not hardcode product prices. If a shopping link is available, check the current price and availability on the retailer’s site. Listings can change after this page is published.</p>
+      </section>
+      <section class="card info">
+        <h2>Amazon Associates</h2>
+        <p>${escapeHtml(AMAZON_ASSOCIATE_STATEMENT)} Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
+        <p>Amazon’s privacy policy applies after you leave this site. See the <a href="/privacy/">privacy policy</a> for how Truck Port Finder itself handles information.</p>
+      </section>
+    </div>
+  </div>`;
+
+  return layout({
+    title: "Affiliate Disclosure | Truck Port Finder",
+    description: "As an Amazon Associate I earn from qualifying purchases. Truck Port Finder may earn commissions from Amazon or ELD partner links at no extra cost to you.",
+    path: "/disclosure/",
+    body,
+    extraHead: legalCrumbs("Affiliate Disclosure", "/disclosure/"),
+  });
+}
+
 function notFound() {
   return layout({
     title: "Page not found | Truck Port Finder",
@@ -535,10 +702,15 @@ await cp(path.join(root, "src/fonts/inter-400.woff"), path.join(dist, "assets/in
 await cp(path.join(root, "src/fonts/inter-700.woff"), path.join(dist, "assets/inter-700.woff"));
 await cp(path.join(root, "data/truck-ports.json"), path.join(dist, "data/truck-ports.json"));
 await cp(path.join(root, "data/affiliate-links.json"), path.join(dist, "data/affiliate-links.json"));
+await cp(path.join(root, "data/site-config.json"), path.join(dist, "data/site-config.json"));
 
 const urls = [canonical("/")];
 await writePage("index.html", homepage());
 await writePage("404.html", notFound());
+await writePage("about/index.html", aboutPage());
+await writePage("privacy/index.html", privacyPage());
+await writePage("disclosure/index.html", disclosurePage());
+urls.push(canonical("/about/"), canonical("/privacy/"), canonical("/disclosure/"));
 await writePage("ports/index.html", portsIndex());
 urls.push(canonical("/ports/"));
 
