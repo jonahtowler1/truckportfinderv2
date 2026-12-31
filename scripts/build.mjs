@@ -127,6 +127,13 @@ function layout({ title, description, path: pagePath, body, extraHead = "", scri
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KQXD2SP9');</script>
+<!-- End Google Tag Manager -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#1B242C">
@@ -149,6 +156,9 @@ function layout({ title, description, path: pagePath, body, extraHead = "", scri
   ${extraHead}
 </head>
 <body id="top">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KQXD2SP9" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
   <a class="skip-link" href="#main">Skip to content</a>
   <header>
     <nav class="wrap" aria-label="Main">
@@ -631,7 +641,7 @@ function privacyPage() {
   const body = `<div class="page legal">
     <p class="eyebrow">Privacy</p>
     <h1>Privacy Policy</h1>
-    <p class="lead">This policy explains what Truck Port Finder does with information when you use truckportfinder.com. Last updated ${escapeHtml(LEGAL_UPDATED)}.</p>
+    <p class="lead">This policy explains what Truck Port Finder does with information when you use truckportfinder.com. Last updated December 31, 2026.</p>
     <div class="stack-cards">
       <section class="card info">
         <h2>The short version</h2>
@@ -647,7 +657,7 @@ function privacyPage() {
       </section>
       <section class="card info">
         <h2>Analytics</h2>
-        <p>Truck Port Finder may use optional privacy-friendly analytics to understand traffic, such as which pages are visited. If analytics are enabled, they are used to measure site use, not to sell personal information or build advertising profiles.</p>
+        <p>This site uses Google Analytics, through Google Tag Manager, to count visits and see which pages are used and where visitors come from. Google Analytics uses cookies for this. You can read <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and opt out with the <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out add-on</a>.</p>
       </section>
       <section class="card info">
         <h2>Affiliate and partner links</h2>
