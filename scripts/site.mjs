@@ -66,17 +66,17 @@ export const CAB_COPY = {
   Hino: {
     short: "Lower dash or driver’s kick panel",
     long: "Check the lower dash below the steering wheel and the driver’s side kick panel. There’s often a removable port cover.",
-    rp1226: "Hino trucks use the primary diagnostic port. If you see an extra connector, check it with your ELD provider.",
+    rp1226: "From our data, Hino trucks use the primary diagnostic port. If you see an extra connector, check it with your ELD provider.",
   },
   Isuzu: {
     short: "Lower dash or driver’s kick panel",
     long: "Check the lower dash below the steering wheel and the driver’s side kick panel. There’s often a removable port cover.",
-    rp1226: "Isuzu trucks use the primary diagnostic port. If you see an extra connector, check it with your ELD provider.",
+    rp1226: "From our data, Isuzu trucks use the primary diagnostic port. If you see an extra connector, check it with your ELD provider.",
   },
   "Light Duty": {
     short: "Under the dash, above the pedals",
     long: "Look under the driver’s side dash, just above the pedals or near the driver’s door. That’s the primary diagnostic port.",
-    rp1226: "Light-duty trucks use the primary diagnostic port. If you see an extra connector, check it with your ELD provider.",
+    rp1226: "From our data, light-duty trucks use the primary diagnostic port. If you see an extra connector, check it with your ELD provider.",
   },
 };
 
@@ -323,8 +323,8 @@ export function makeFaqs(make, groups) {
     return isUnknown(group.rows[0]) ? `${years}: check the cab` : `${years}: ${displayPort(group.portType)}`;
   }).join("; ");
   return [
-    [`What diagnostic port does a ${name} use?`, `It depends on the year. ${summary}. Match the socket in the cab before you buy a cable.`],
-    [`When did ${name} trucks change diagnostic ports?`, `Open a year from the list on this page. Each ${name} year page shows the port for that model year.`],
+    [`What diagnostic port does a ${name} use?`, `From our data, it depends on the year. ${summary}. Match the socket in the cab before you buy a cable.`],
+    [`When did ${name} trucks change diagnostic ports?`, `Open a year from the list on this page. Each ${name} year page shows the port our data lists for that model year.`],
     ["Do I need an ELD adapter?", "Most heavy-duty ELDs come with a 9-pin cable, so a 9-Pin J1939 truck can often plug in directly. 6-Pin J1708, Volvo/Mack 16-Pin J1939, and 16-Pin OBD-II trucks need the matching harness. 14-Pin RP1226 is an accessory port that sits next to the diagnostic port."],
   ];
 }

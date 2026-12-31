@@ -286,23 +286,22 @@ function yearNote(row) {
   const prev = groups[index - 1];
   const next = groups[index + 1];
   const make = displayMake(row.make);
-  const trucks = `${make} trucks`;
   if (isUnknown(row) && next) {
-    return `${trucks} switch to ${displayPort(next.portType)} in <a href="${yearPath(row.make, next.start)}">${next.start}</a>. If yours was built around that year, check the socket before you buy a cable.`;
+    return `From our data, ${make} moved to ${displayPort(next.portType)} around <a href="${yearPath(row.make, next.start)}">${next.start}</a>. If yours was built around that year, check the socket before you buy a cable.`;
   }
   if (row.portType === "14-Pin") {
-    return `This list shows 14-Pin RP1226 from ${current.start}. Some earlier models already had it, and you may still find a separate 9-pin service port.`;
+    return `From our data, 14-Pin RP1226 shows up around ${current.start}. Some earlier models already had it, and you may still find a separate 9-pin service port.`;
   }
   if (prev && next) {
-    return `${trucks} switched from ${displayPort(prev.portType)} to ${displayPort(row.portType)} in <a href="${yearPath(row.make, current.start)}">${current.start}</a>. The next change is <a href="${yearPath(row.make, next.start)}">${displayPort(next.portType)} in ${next.start}</a>. Trucks built around either changeover year can have either port, so check yours.`;
+    return `From our data, ${make} moved from ${displayPort(prev.portType)} to ${displayPort(row.portType)} around <a href="${yearPath(row.make, current.start)}">${current.start}</a>. The next change looks like <a href="${yearPath(row.make, next.start)}">${displayPort(next.portType)} around ${next.start}</a>. Trucks built around either changeover year can have either port, so check yours.`;
   }
   if (prev) {
-    return `${trucks} switched from the ${displayPort(prev.portType)} port to the ${displayPort(row.portType)} port in <a href="${yearPath(row.make, current.start)}">${current.start}</a>. If your truck was built close to that year, take a quick look before you buy a cable.`;
+    return `From our data, ${make} moved from the ${displayPort(prev.portType)} port to the ${displayPort(row.portType)} port around <a href="${yearPath(row.make, current.start)}">${current.start}</a>. If your truck was built close to that year, take a quick look before you buy a cable.`;
   }
   if (next) {
-    return `${trucks} stayed on the ${displayPort(row.portType)} through ${current.end}, then switched to <a href="${yearPath(row.make, next.start)}">${displayPort(next.portType)} in ${next.start}</a>. Trucks built around the changeover year can have either port, so check yours.`;
+    return `From our data, ${make} stayed on the ${displayPort(row.portType)} through about ${current.end}, then moved to <a href="${yearPath(row.make, next.start)}">${displayPort(next.portType)} around ${next.start}</a>. Trucks built around the changeover year can have either port, so check yours.`;
   }
-  return `${trucks} from ${current.start} through ${current.end} use the ${displayPort(row.portType)}. Match the socket in the cab, then check your ELD provider’s vehicle list before you order a cable.`;
+  return `From our data, ${make} used the ${displayPort(row.portType)} from about ${current.start} through ${current.end}. Match the socket in the cab, then check your ELD provider’s vehicle list before you order a cable.`;
 }
 
 function answerCard(row, { matched = false, portType = row.portType } = {}) {
@@ -434,7 +433,7 @@ function makePage(make) {
     <p class="eyebrow">${escapeHtml(displayMake(make))} · 2000–2027</p>
     <h1>${escapeHtml(displayMake(make))} diagnostic ports</h1>
     <p class="lead">Pick a year to see which diagnostic port that ${escapeHtml(displayMake(make))} uses and whether a 9-pin ELD needs an adapter.</p>
-    <section class="card info"><h2>Port transitions</h2><ul class="notes">${overview}</ul></section>
+    <section class="card info"><h2>Port transitions</h2><p>From our data, these are the ports by year. Trucks built near a change can vary, so check the cab.</p><ul class="notes">${overview}</ul></section>
     <h2 style="margin:24px 0 8px">Choose a year</h2>
     <div class="year-pills">${pills}</div>
     ${faqBlock(faqs)}
