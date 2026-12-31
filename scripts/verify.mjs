@@ -68,6 +68,58 @@ if (!homepage.includes("Find my port")) fail("Homepage is missing lookup button"
 if (!homepage.includes('"@type":"WebSite"')) fail("Homepage is missing WebSite JSON-LD");
 if (!homepage.includes('property="og:image"')) fail("Homepage is missing og:image");
 
+function selectInnerHtml(html, id) {
+  const match = html.match(new RegExp(`<select[^>]*id="${id}"[^>]*>([\\s\\S]*?)</select>`));
+  return match ? match[1] : "";
+}
+
+function optionValues(selectHtml) {
+  return [...selectHtml.matchAll(/<option\b([^>]*)>(.*?)<\/option>/g)].map((match) => {
+    const value = match[1].match(/\bvalue="([^"]*)"/);
+    return { value: value ? value[1] : "", label: match[2], attrs: match[1] };
+  });
+}
+
+const expectedMakes = [...MAKE_ORDER];
+const extraMakes = [...new Set(trucks.map((row) => row.make))]
+  .filter((make) => !MAKE_ORDER.includes(make))
+  .sort((a, b) => a.localeCompare(b));
+expectedMakes.push(...extraMakes);
+const expectedYears = [...new Set(trucks.map((row) => row.year))].sort((a, b) => b - a).map(String);
+
+const makeOptions = optionValues(selectInnerHtml(homepage, "make"));
+const yearOptions = optionValues(selectInnerHtml(homepage, "year"));
+if (!makeOptions[0] || makeOptions[0].value !== "" || !/\bdisabled\b/.test(makeOptions[0].attrs) || !/\bselected\b/.test(makeOptions[0].attrs) || makeOptions[0].label !== "Select make") {
+  fail("Homepage make select is missing the disabled Select make placeholder");
+}
+if (!yearOptions[0] || yearOptions[0].value !== "" || !/\bdisabled\b/.test(yearOptions[0].attrs) || !/\bselected\b/.test(yearOptions[0].attrs) || yearOptions[0].label !== "Select year") {
+  fail("Homepage year select is missing the disabled Select year placeholder");
+}
+const makeValues = makeOptions.slice(1).map((option) => option.value);
+const yearValues = yearOptions.slice(1).map((option) => option.value);
+if (makeValues.join("|") !== expectedMakes.join("|")) {
+  fail(`Homepage make options are ${makeValues.join(", ") || "(empty)"}; expected ${expectedMakes.join(", ")}`);
+}
+if (yearValues.join("|") !== expectedYears.join("|")) {
+  fail(`Homepage year options are ${yearValues.join(", ") || "(empty)"}; expected ${expectedYears.join(", ")}`);
+}
+if (makeValues.length !== 10) fail(`Expected 10 static make options, found ${makeValues.length}`);
+if (yearValues.length !== 28) fail(`Expected 28 static year options, found ${yearValues.length}`);
+
+const lookupJs = await readFile(path.join(dist, "assets/lookup.js"), "utf8");
+if (lookupJs.includes("fetch(") || lookupJs.includes("truck-ports.json")) {
+  fail("lookup.js still fetches truck-ports.json to populate the dropdowns");
+}
+const sessionCalls = [...lookupJs.matchAll(/sessionStorage\.(getItem|setItem)\(/g)];
+if (!sessionCalls.length) fail("lookup.js no longer reads or writes sessionStorage");
+for (const match of sessionCalls) {
+  const before = lookupJs.slice(Math.max(0, match.index - 80), match.index);
+  if (!/try\s*\{[\s\S]*$/.test(before)) {
+    fail("lookup.js sessionStorage calls are not wrapped in try/catch");
+    break;
+  }
+}
+
 const unknownRows = trucks.filter(isUnknown);
 if (unknownRows.length !== 0) fail(`Expected 0 unknown rows, found ${unknownRows.length}`);
 
@@ -94,10 +146,29 @@ for (const row of trucks) {
   if (row.notes?.length && !html.includes("Model &amp; transition notes") && !html.includes("Model & transition notes")) {
     fail(`Year page ${row.make} ${row.year} is missing model notes`);
   }
+  if (row.portType === "9-Pin J1939") {
+    if (!html.includes("No adapter needed for most ELDs")) {
+      fail(`Year page ${row.make} ${row.year} is missing the most-ELDs adapter badge`);
+    }
+    if (html.includes("Direct plug-in") || html.includes(">No adapter needed<") || html.includes("No adapter needed</span>")) {
+      fail(`Year page ${row.make} ${row.year} still uses the old direct plug-in badge`);
+    }
+  } else if (row.adapterRequired) {
+    if (!html.includes("Adapter needed for 9-pin ELDs")) {
+      fail(`Year page ${row.make} ${row.year} is missing the 9-pin ELD adapter badge`);
+    }
+    if (html.includes(">Adapter needed<") || html.includes("Adapter needed</span>")) {
+      fail(`Year page ${row.make} ${row.year} still uses the old Adapter needed badge`);
+    }
+    if (!html.includes("Most heavy-duty ELDs come with a 9-pin cable")) {
+      fail(`Year page ${row.make} ${row.year} is missing the ELD adapter explanation`);
+    }
+  }
 }
 
 const sample = await readFile(path.join(dist, "freightliner/2019/index.html"), "utf8");
 if (!sample.includes("Black vs. Green 9-Pin")) fail("2019 Freightliner is missing black vs green callout");
+if (!sample.includes("No adapter needed for most ELDs")) fail("2019 Freightliner is missing the most-ELDs adapter badge");
 if (!sample.includes("Change truck")) fail("Year page is missing Change truck");
 if (!sample.includes('"@type":"FAQPage"') || !sample.includes('"@type":"BreadcrumbList"')) {
   fail("Year page is missing FAQ or breadcrumb JSON-LD");
@@ -120,6 +191,8 @@ const volvo2014 = await readFile(path.join(dist, "volvo/2014/index.html"), "utf8
 if (!volvo2014.includes("16-Pin J1939 (Volvo/Mack)")) fail("2014 Volvo is missing 16-pin J1939");
 if (!volvo2014.includes("pins 3 and 11") && !volvo2014.includes("pins 3 &amp; 11")) fail("2014 Volvo is missing the J1939 pin warning");
 if (!volvo2014.includes("NOT standard OBD-II") && !volvo2014.includes("not standard OBD-II")) fail("2014 Volvo is missing the not-OBD-II warning");
+if (!volvo2014.includes("Adapter needed for 9-pin ELDs")) fail("2014 Volvo is missing the 9-pin ELD adapter badge");
+if (!volvo2014.includes("Most heavy-duty ELDs come with a 9-pin cable")) fail("2014 Volvo is missing the ELD adapter explanation");
 
 const mack2010 = await readFile(path.join(dist, "mack/2010/index.html"), "utf8");
 if (!mack2010.includes("9-Pin J1939")) fail("2010 Mack should be 9-pin J1939");
@@ -249,8 +322,9 @@ for (const file of htmlFiles) {
   if (!html.includes('href="/about/"') || !html.includes('href="/privacy/"') || !html.includes('href="/disclosure/"')) {
     fail(`Missing legal footer links in ${path.relative(dist, file)}`);
   }
-  if (!html.includes("As an Amazon Associate I earn from qualifying purchases.")) {
-    fail(`Missing Amazon Associate statement in ${path.relative(dist, file)}`);
+  const footer = html.match(/<footer[\s\S]*?<\/footer>/);
+  if (footer && footer[0].includes("As an Amazon Associate I earn from qualifying purchases.")) {
+    fail(`Footer still includes the Amazon Associate statement in ${path.relative(dist, file)}`);
   }
   if (/\[(?:TO BE CONFIRMED|EMAIL|CONTACT)[^\]]*\]/i.test(html)) {
     fail(`Placeholder brackets in ${path.relative(dist, file)}`);

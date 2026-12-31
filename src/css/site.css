@@ -93,13 +93,13 @@ footer svg{width:16px!important}
 .face svg{width:100%}
 .answer h2{font-size:23px;letter-spacing:-.04em}
 .eyebrow{font-size:11px;font-weight:700;letter-spacing:.095em;text-transform:uppercase;color:var(--muted);line-height:1.4}
-.badge{margin-top:10px;border-radius:7px;background:#e9edee;display:inline-flex;align-items:center;font-weight:700;font-size:13px;letter-spacing:-.015em;gap:6px;padding:6px 9px;line-height:1.4}
+.badge{margin-top:12px;border-radius:7px;background:#e9edee;display:inline-flex;align-items:center;font-weight:700;font-size:13px;letter-spacing:-.015em;gap:6px;padding:6px 9px;line-height:1.4;max-width:100%}
 .badge svg{width:17px;height:17px}
 .direct{background:#e5f1eb;color:#21553f}
 .secondary-port{margin-top:10px;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:-.015em;color:#36434b}
 .secondary-port svg{width:17px;height:17px}
 .model-notes{margin-top:0}
-.location{margin-top:17px;border-top:1px solid var(--rule);padding-top:15px;display:flex;align-items:center;font-size:14px;letter-spacing:-.015em;gap:9px;color:#36434b}
+.location{margin-top:14px;border-top:1px solid var(--rule);padding-top:15px;display:flex;align-items:center;font-size:14px;letter-spacing:-.015em;gap:9px;color:#36434b}
 .location svg{width:18px}
 .resultgrid,.stack,.secondary{display:grid;gap:var(--gap);align-content:start;min-width:0}
 .resultgrid{align-items:start}
@@ -208,7 +208,7 @@ dialog .action{margin-top:22px}
  .stepper a,.stepper span{min-width:101px;font-size:16px;gap:8px}
  .change,.inline{font-size:16px}.resultgrid{grid-template-columns:1.35fr 1fr;gap:26px}
  .answer .row{gap:24px}.face{width:32%;max-width:170px}.answer h2{font-size:clamp(26px,2.6vw,36px)}
- .answer{padding:28px 30px 23px}.badge{padding:7px 11px;margin-top:14px}.location{margin-top:22px;padding-top:20px}
+ .answer{padding:28px 30px 23px}.badge{padding:7px 11px;margin-top:16px}.location{margin-top:18px;padding-top:20px}
  .info h2,.comparison h2,.assist>h2,.questions h2{font-size:22px;margin-bottom:14px}
  p,.questions summary,.notes li{font-size:16px}.transition p{font-size:15px}.transition h3{font-size:17px}
  .hardware h2,.assist h2{font-size:clamp(20px,1.95vw,26px)}
@@ -227,9 +227,7 @@ dialog .action{margin-top:22px}
 }
 h1[tabindex]:focus,.guides:focus{outline:none}
 .badge.direct{line-height:1.42}
-@media(max-width:520px),(min-width:840px) and (max-width:1000px){
- .direct .dot{display:none}.direct .noadapter{font-weight:400;display:block}.direct{padding:6px 12px 6px 9px}
-}
+.hardware>p{margin:12px 0 0}
 @media(max-width:839px){
  .stack,.secondary{display:contents}
  .assist{order:1}.questions{order:2}
@@ -260,7 +258,6 @@ h1[tabindex]:focus,.guides:focus{outline:none}
 .howto li+li,.faq-block details+details{margin-top:8px}
 .rp1226-note{margin-top:16px}
 .hidden-match{display:none}
-footer .disclosure{margin:0;text-align:left}
 .legal .stack-cards{display:grid;gap:16px;margin-top:8px}
 .legal h2{font-size:19px;margin:0 0 10px}
 .legal p+p,.legal ol,.legal ul{margin-top:12px}

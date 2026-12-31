@@ -36,7 +36,7 @@ To turn a link on, set either:
 
 When an Amazon affiliate URL is active, the site shows an affiliate-link badge next to the button and the disclosure from that same file.
 
-The shared footer always includes the Amazon Associates statement: `As an Amazon Associate I earn from qualifying purchases.`
+The Amazon Associates statement stays on `/disclosure/`. The shared footer links to that page.
 
 Do not add Rand McNally part numbers or branding.
 

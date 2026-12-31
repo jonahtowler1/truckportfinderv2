@@ -14,6 +14,9 @@ import {
   displayMake,
   displayPort,
   displayAdapter,
+  adapterBadge,
+  adapterSummary,
+  ADAPTER_WHY,
   isUnknown,
   canonical,
   yearPath,
@@ -43,7 +46,14 @@ const art = await loadArt(root);
 const privacyEmail = contactEmail(siteConfig);
 
 function sortMakes(makes) {
-  return [...makes].sort((a, b) => MAKE_ORDER.indexOf(a) - MAKE_ORDER.indexOf(b));
+  return [...makes].sort((a, b) => {
+    const ai = MAKE_ORDER.indexOf(a);
+    const bi = MAKE_ORDER.indexOf(b);
+    if (ai === -1 && bi === -1) return a.localeCompare(b);
+    if (ai === -1) return 1;
+    if (bi === -1) return -1;
+    return ai - bi;
+  });
 }
 
 const makes = sortMakes([...new Set(trucks.map((row) => row.make))]);
@@ -159,7 +169,6 @@ function layout({ title, description, path: pagePath, body, extraHead = "", scri
       <a href="/privacy/">Privacy Policy</a>
       <a href="/disclosure/">Affiliate Disclosure</a>
     </nav>
-    <p class="disclosure">${escapeHtml(AMAZON_ASSOCIATE_STATEMENT)}</p>
   </footer>
   ${scripts}
 </body>
@@ -194,6 +203,7 @@ function adapterCard(portType) {
   const cable = portType === "6-Pin J1708" ? art["cable-round"] : art["cable-square"];
   return `<section class="card hardware">
     <div class="row"><div><div class="eyebrow">Recommended adapter</div><h2>${escapeHtml(port.name)} → 9-Pin ELD</h2></div>${cable}</div>
+    <p>${escapeHtml(ADAPTER_WHY)}</p>
     <ul class="notes">${notes.map((text) => `<li>${icon("check")}${escapeHtml(text)}</li>`).join("")}</ul>
     ${buyButton(item)}
     ${affiliateHref(item, affiliates) ? disclosure() : ""}
@@ -303,9 +313,9 @@ function answerCard(row, { matched = false, portType = row.portType } = {}) {
     : "";
   return `<section class="card answer"><div class="row"><div class="face">${face(portType)}</div><div>
     <h2>${escapeHtml(port.name)}</h2>
-    <span class="badge ${direct ? "direct" : ""}">${icon(direct ? "check" : "plug")}${direct ? `<span>Direct plug-in<span class="dot"> · </span><span class="noadapter">No adapter needed</span></span>` : "Adapter needed"}</span>
     ${secondary}
   </div></div>
+  <span class="badge ${direct ? "direct" : ""}">${icon(direct ? "check" : "plug")}${escapeHtml(adapterBadge(!direct))}</span>
   <div class="location">${icon(matched ? "check" : "pin")}${escapeHtml(location)}</div></section>`;
 }
 
@@ -331,7 +341,22 @@ function knownPanels(row, { matched = false, portType = row.portType, includeFaq
   ${includeVerify && !matched ? verifySheet(row) : ""}`;
 }
 
+function lookupMakeOptions(makeList) {
+  return [`<option value="" disabled selected>Select make</option>`]
+    .concat(makeList.map((make) => `<option value="${escapeHtml(make)}">${escapeHtml(displayMake(make))}</option>`))
+    .join("");
+}
+
+function lookupYearOptions(years) {
+  return [`<option value="" disabled selected>Select year</option>`]
+    .concat(years.map((year) => `<option value="${year}">${year}</option>`))
+    .join("");
+}
+
 function homepage() {
+  const lookupYears = [...new Set(trucks.map((row) => row.year))].sort((a, b) => b - a);
+  const makeOptions = lookupMakeOptions(makes);
+  const yearOptions = lookupYearOptions(lookupYears);
   const makeBlocks = makes.map((make) => {
     const groups = groupTransitions(byMake[make]);
     const years = [...byMake[make]].sort((a, b) => b.year - a.year)
@@ -352,8 +377,8 @@ function homepage() {
     <div class="hero"><div><h1>Find your truck’s<br>diagnostic port</h1><p>Check your port type and see if your ELD needs an adapter.</p></div>${art.tractor}</div>
     <form class="card lookup" id="lookup-form" aria-label="Truck lookup">
       <div class="fields">
-        <label>Make<span class="select"><select required name="make" id="make"><option value="" disabled selected>Select make</option></select>${icon("down")}</span></label>
-        <label>Year<span class="select"><select required name="year" id="year"><option value="" disabled selected>Select year</option></select>${icon("down")}</span></label>
+        <label>Make<span class="select"><select required name="make" id="make">${makeOptions}</select>${icon("down")}</span></label>
+        <label>Year<span class="select"><select required name="year" id="year">${yearOptions}</select>${icon("down")}</span></label>
         <button class="action find" type="submit">${icon("search")}Find my port</button>
       </div>
     </form>
@@ -401,7 +426,7 @@ function makePage(make) {
   const overview = groups.map((group) => {
     const years = group.start === group.end ? `${group.start}` : `${group.start}–${group.end}`;
     if (isUnknown(group.rows[0])) return `<li>${icon("hint")}<span><strong>${years}:</strong> port not confirmed. Check the cab.</span></li>`;
-    return `<li>${icon("check")}<span><strong>${years}:</strong> ${escapeHtml(displayPort(group.portType))}${group.adapterRequired ? " · adapter needed" : " · direct plug-in"}</span></li>`;
+    return `<li>${icon("check")}<span><strong>${years}:</strong> ${escapeHtml(displayPort(group.portType))} · ${escapeHtml(adapterSummary(group.adapterRequired))}</span></li>`;
   }).join("");
 
   const body = `<div class="page">
