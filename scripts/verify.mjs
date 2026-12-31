@@ -221,7 +221,11 @@ const legalPages = [
     required: [
       "no user accounts",
       "Netlify",
-      "privacy-friendly analytics",
+      "Google Analytics",
+      "Google Tag Manager",
+      "https://policies.google.com/privacy",
+      "https://tools.google.com/dlpage/gaoptout",
+      "December 31, 2026",
       "Amazon or ELD providers",
       "Privacy questions",
     ],
@@ -312,6 +316,12 @@ for (const file of htmlFiles) {
   const html = await readFile(file, "utf8");
   if (!html.includes("<title>") || !html.includes('name="description"') || !html.includes('rel="canonical"')) {
     fail(`Missing SEO tags in ${path.relative(dist, file)}`);
+  }
+  if (!html.includes("GTM-KQXD2SP9") || !html.includes("<!-- Google Tag Manager -->") || !html.includes("<!-- Google Tag Manager (noscript) -->")) {
+    fail(`Missing Google Tag Manager snippets in ${path.relative(dist, file)}`);
+  }
+  if (html.includes("gtag/js") || html.includes("googletagmanager.com/gtag/js")) {
+    fail(`Unexpected gtag.js snippet in ${path.relative(dist, file)}`);
   }
   if (!html.includes('property="og:title"') || !html.includes('property="og:image"') || !html.includes('name="twitter:card"')) {
     fail(`Missing social tags in ${path.relative(dist, file)}`);
